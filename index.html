@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dillo Demolition: Asset Browser</title>
+<!-- Template for tools/make_asset_site.py: it copies this to asset_site/index.html next to data.js. -->
+<style>
+  :root {
+    --sand: #f3e3cc; --sand2: #ead5b6; --card: #fbf3e6; --ink: #2e222f; --muted: #7a6a6a;
+    --rust: #9e4539; --rust2: #c8613f; --line: #d9c6a8; --night: #17121c; --night2: #231b2b;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--sand); color: var(--ink); font: 14px/1.4 "Segoe UI", system-ui, sans-serif; }
+  header { position: sticky; top: 0; z-index: 5; background: var(--ink); color: var(--sand); }
+  .bar { display: flex; align-items: center; gap: 16px; padding: 10px 20px; }
+  .bar h1 { margin: 0; font-size: 18px; letter-spacing: .04em; font-weight: 800; }
+  .bar h1 span { color: var(--rust2); }
+  .bar .built { color: #b8a58f; font-size: 12px; }
+  .bar input { margin-left: auto; width: 260px; padding: 7px 12px; border-radius: 18px; border: 0;
+               background: #3b2e3d; color: var(--sand); font: inherit; outline: none; }
+  .bar input::placeholder { color: #a8958a; }
+  nav { display: flex; gap: 4px; padding: 0 16px; overflow-x: auto; }
+  nav button { background: none; border: 0; color: #cdb9a2; font: 600 14px "Segoe UI", sans-serif; padding: 9px 14px 11px;
+               cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; }
+  nav button:hover { color: #fff; }
+  nav button.on { color: #fff; border-bottom-color: var(--rust2); }
+  nav button small { color: #9b8775; font-weight: 400; margin-left: 4px; }
+  main { padding: 18px 24px 60px; max-width: 1700px; margin: 0 auto; }
+  .jump { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+  .jump a { font-size: 12px; color: var(--rust); background: var(--sand2); padding: 3px 10px; border-radius: 12px;
+            text-decoration: none; }
+  .jump a:hover { background: var(--line); }
+  h2 { color: var(--rust); margin: 26px 0 10px; font-size: 20px; scroll-margin-top: 110px; }
+  h2 small { color: var(--muted); font-size: 13px; font-weight: 400; margin-left: 8px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; }
+  .grid.wide { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; cursor: pointer;
+          transition: transform .12s, box-shadow .12s; display: flex; flex-direction: column; }
+  .card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(46, 34, 47, .15); }
+  .pic { height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden;
+         background: repeating-conic-gradient(#efe0c8 0 25%, #f6ead7 0 50%) 0 0 / 16px 16px; }
+  .wide .pic { height: 200px; background: #2a2230; }
+  .pic img { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .pixel { image-rendering: pixelated; }
+  .pic canvas { image-rendering: pixelated; }
+  .info { padding: 8px 11px 10px; }
+  .info b { display: block; font-size: 14px; }
+  .info p { margin: 2px 0 0; color: var(--muted); font-size: 12px; display: -webkit-box; -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical; overflow: hidden; }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+  .chip { font-size: 11px; padding: 2px 8px; border-radius: 10px; background: var(--sand2); color: var(--ink);
+          border: 0; cursor: pointer; font-family: inherit; }
+  .chip.on { background: var(--rust); color: #fff; }
+  .chip.more { background: none; color: var(--muted); }
+  .empty { color: var(--muted); padding: 40px 0; text-align: center; }
+
+  /* viewer */
+  #viewer { position: fixed; inset: 0; z-index: 20; background: rgba(15, 10, 18, .96); display: none; color: #f1e4d2; }
+  #viewer.open { display: flex; flex-direction: column; }
+  .vtop { display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-bottom: 1px solid #33283a; }
+  .vtop h3 { margin: 0; font-size: 17px; }
+  .vtop .vnote { color: #b8a58f; font-size: 13px; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .vbtn { background: #2c2233; color: #f1e4d2; border: 1px solid #45384d; border-radius: 6px; padding: 5px 11px;
+          cursor: pointer; font: 600 13px "Segoe UI", sans-serif; }
+  .vbtn:hover { background: #3c2f45; }
+  .vbtn.on { background: var(--rust); border-color: var(--rust); }
+  .vbody { flex: 1; display: flex; min-height: 0; }
+  #stage { flex: 1; position: relative; overflow: hidden; cursor: grab; touch-action: none; }
+  #stage.drag { cursor: grabbing; }
+  #stage > img, #stage > canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; user-select: none;
+                                   -webkit-user-drag: none; }
+  .hint { position: absolute; left: 12px; bottom: 10px; font-size: 12px; color: #8f7f8f; pointer-events: none; }
+  .zoomtag { position: absolute; right: 12px; bottom: 10px; font-size: 12px; color: #8f7f8f; }
+  #side { width: 270px; border-left: 1px solid #33283a; overflow-y: auto; padding: 12px 14px; display: none; }
+  #side.on { display: block; }
+  #side h4 { margin: 4px 0 8px; color: var(--rust2); font-size: 14px; }
+  #side ul { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+  #side li { display: flex; justify-content: space-between; padding: 3px 0; border-bottom: 1px solid #2a2130; }
+  #side li span { color: #8f7f8f; }
+  .vbottom { display: flex; gap: 8px; padding: 8px 16px 12px; overflow-x: auto; border-top: 1px solid #33283a; }
+  .vbottom:empty { display: none; }
+  .thumb { height: 64px; min-width: 64px; border: 2px solid transparent; border-radius: 6px; background: #241c29;
+           cursor: pointer; padding: 2px; display: flex; flex-direction: column; align-items: center; }
+  .thumb img { height: 46px; }
+  .thumb span { font-size: 10px; color: #b8a58f; }
+  .thumb.on { border-color: var(--rust2); }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>DILLO DEMOLITION <span>Asset Browser</span></h1>
+    <span class="built" id="built"></span>
+    <input id="search" type="search" placeholder="Search everything (e.g. gator, hat, saloon)">
+  </div>
+  <nav id="nav"></nav>
+</header>
+<main id="main"></main>
+
+<div id="viewer">
+  <div class="vtop">
+    <h3 id="vname"></h3><span class="vnote" id="vnote"></span>
+    <span id="vtools"></span>
+    <button class="vbtn" id="vprev" title="Previous (left arrow)">&#8592;</button>
+    <button class="vbtn" id="vnext" title="Next (right arrow)">&#8594;</button>
+    <button class="vbtn" id="vclose" title="Close (Esc)">&#10005;</button>
+  </div>
+  <div class="vbody">
+    <div id="stage"><span class="hint">Drag to pan, scroll to zoom, double-click to zoom in. F = fit.</span>
+      <span class="zoomtag" id="zoomtag"></span></div>
+    <div id="side"></div>
+  </div>
+  <div class="vbottom" id="vbottom"></div>
+</div>
+
+<script src="data.js"></script>
+<script>
+const A = window.ASSETS;
+const $ = (id) => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls;
+  if (text != null) e.textContent = text; return e; };
+let current = A.sections[0].id;
+$("built").textContent = "pictures from " + A.built;
+
+// ---------- sprite strips: one clock for every animated canvas on screen
+const players = new Set();
+const imgCache = {};
+function loadImg(src) {
+  if (!imgCache[src]) { const i = new Image(); i.src = src; imgCache[src] = i; }
+  return imgCache[src];
+}
+function spritePlayer(canvas, anim, box) {
+  const pl = { canvas, anim, img: loadImg(anim.src), visible: true, box };
+  pl.set = (a) => { pl.anim = a; pl.img = loadImg(a.src); size(); };
+  function size() {
+    const a = pl.anim;
+    const s = Math.max(1, Math.floor(pl.box / Math.max(a.fw, a.fh)));
+    canvas.width = a.fw * s; canvas.height = a.fh * s; pl.scale = s;
+  }
+  size();
+  players.add(pl);
+  return pl;
+}
+const seen = new IntersectionObserver((es) => es.forEach((e) => { if (e.target._pl) e.target._pl.visible = e.isIntersecting; }));
+function tick(t) {
+  for (const pl of players) {
+    if (!pl.visible || !pl.img.complete || !pl.canvas.isConnected) continue;
+    const a = pl.anim, ctx = pl.canvas.getContext("2d");
+    const f = a.frames > 1 ? Math.floor(t / 1000 * a.fps) % a.frames : 0;
+    ctx.imageSmoothingEnabled = false;
+    ctx.clearRect(0, 0, pl.canvas.width, pl.canvas.height);
+    ctx.drawImage(pl.img, f * a.fw, 0, a.fw, a.fh, 0, 0, a.fw * pl.scale, a.fh * pl.scale);
+  }
+  for (const pl of players) if (!pl.canvas.isConnected && pl.canvas !== stageCanvas) players.delete(pl);
+  requestAnimationFrame(tick);
+}
+requestAnimationFrame(tick);
+
+// ---------- pages
+function navigate(id) {
+  current = id; $("search").value = "";
+  render();
+  window.scrollTo(0, 0);
+}
+function buildNav() {
+  const nav = $("nav"); nav.innerHTML = "";
+  for (const s of A.sections) {
+    const n = s.groups.reduce((k, g) => k + g.items.length, 0);
+    const b = el("button", s.id === current ? "on" : "", s.title);
+    b.append(el("small", null, n));
+    b.onclick = () => navigate(s.id);
+    nav.append(b);
+  }
+}
+function card(it, list, index) {
+  const c = el("div", "card");
+  const pic = el("div", "pic");
+  if (it.anims && it.anims.length) {
+    const cv = el("canvas");
+    cv._pl = spritePlayer(cv, it.anims[0], 160);
+    seen.observe(cv);
+    pic.append(cv);
+  } else if (it.img) {
+    const im = el("img", it.pixel === false ? "" : "pixel");
+    im.loading = "lazy"; im.src = it.img; im.alt = it.name;
+    pic.append(im);
+  }
+  c.append(pic);
+  const info = el("div", "info");
+  info.append(el("b", null, it.name));
+  if (it.note) info.append(el("p", null, it.note));
+  if (it.anims && it.anims.length > 1) {
+    const chips = el("div", "chips");
+    const show = it.anims.slice(0, 6);
+    show.forEach((a, i) => {
+      const ch = el("button", "chip" + (i === 0 ? " on" : ""), a.label);
+      ch.onclick = (ev) => { ev.stopPropagation(); pic.firstChild._pl.set(a);
+        chips.querySelectorAll(".chip").forEach((x) => x.classList.remove("on")); ch.classList.add("on"); };
+      chips.append(ch);
+    });
+    if (it.anims.length > 6) chips.append(el("span", "chip more", "+" + (it.anims.length - 6) + " more"));
+    info.append(chips);
+  }
+  c.append(info);
+  c.onclick = () => openViewer(list, index);
+  return c;
+}
+function grid(items, wide) {
+  const g = el("div", "grid" + (wide ? " wide" : ""));
+  items.forEach((it, i) => g.append(card(it, items, i)));
+  return g;
+}
+function render() {
+  buildNav();
+  const main = $("main"); main.innerHTML = "";
+  const q = $("search").value.trim().toLowerCase();
+  if (q) {
+    let any = false;
+    for (const s of A.sections) for (const g of s.groups) {
+      const hits = g.items.filter((it) => (it.name + " " + (it.note || "") + " " + g.title + " " +
+        (it.objects || []).map((o) => o[0]).join(" ") + " " + (it.anims || []).map((a) => a.label).join(" "))
+        .toLowerCase().includes(q));
+      if (!hits.length) continue;
+      any = true;
+      const h = el("h2", null, s.title + ": " + g.title);
+      main.append(h, grid(hits, s.id === "maps" || s.id === "places"));
+    }
+    if (!any) main.append(el("div", "empty", "Nothing matches “" + q + "”."));
+    return;
+  }
+  const s = A.sections.find((x) => x.id === current);
+  if (s.groups.length > 2) {
+    const j = el("div", "jump");
+    s.groups.forEach((g, i) => { const a = el("a", null, g.title); a.href = "#g" + i; j.append(a); });
+    main.append(j);
+  }
+  s.groups.forEach((g, i) => {
+    const h = el("h2", null, g.title); h.id = "g" + i;
+    h.append(el("small", null, g.items.length + (g.items.length === 1 ? " item" : " items")));
+    main.append(h, grid(g.items, s.id === "maps" || s.id === "places"));
+  });
+}
+$("search").addEventListener("input", render);
+
+// ---------- viewer: pan + zoom for pictures and maps, big player for sprites
+let vList = [], vIndex = 0, view = { x: 0, y: 0, s: 1 }, stageImg = null, stageCanvas = null, stagePl = null;
+const stage = $("stage");
+function applyView() {
+  const t = stageImg || stageCanvas;
+  if (t) t.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.s})`;
+  $("zoomtag").textContent = Math.round(view.s * 100) + "%";
+}
+function natural() {
+  if (stageImg) return [stageImg.naturalWidth, stageImg.naturalHeight];
+  if (stageCanvas) return [stageCanvas.width, stageCanvas.height];
+  return [1, 1];
+}
+function fit() {
+  const [w, h] = natural(), r = stage.getBoundingClientRect();
+  const s = Math.min(r.width / w, r.height / h) * 0.96;
+  view = { s, x: (r.width - w * s) / 2, y: (r.height - h * s) / 2 };
+  applyView();
+}
+function zoomAt(px, py, f) {
+  const ns = Math.min(Math.max(view.s * f, 0.05), 40);
+  view.x = px - (px - view.x) * ns / view.s; view.y = py - (py - view.y) * ns / view.s; view.s = ns;
+  applyView();
+}
+stage.addEventListener("wheel", (e) => { e.preventDefault(); const r = stage.getBoundingClientRect();
+  zoomAt(e.clientX - r.left, e.clientY - r.top, e.deltaY < 0 ? 1.2 : 1 / 1.2); }, { passive: false });
+let drag = null;
+stage.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y };
+  stage.setPointerCapture(e.pointerId); stage.classList.add("drag"); });
+stage.addEventListener("pointermove", (e) => { if (!drag) return;
+  view.x = drag.vx + e.clientX - drag.x; view.y = drag.vy + e.clientY - drag.y; applyView(); });
+stage.addEventListener("pointerup", () => { drag = null; stage.classList.remove("drag"); });
+stage.addEventListener("dblclick", (e) => { const r = stage.getBoundingClientRect();
+  zoomAt(e.clientX - r.left, e.clientY - r.top, 2); });
+
+function clearStage() {
+  if (stageImg) stageImg.remove();
+  if (stageCanvas) { stageCanvas.remove(); players.delete(stagePl); }
+  stageImg = stageCanvas = stagePl = null;
+}
+function showPicture(src, pixel) {
+  clearStage();
+  stageImg = el("img", pixel ? "pixel" : "");
+  stageImg.draggable = false;
+  stageImg.onload = fit;
+  stageImg.src = src;
+  stage.prepend(stageImg);
+}
+function showSprite(anim) {
+  clearStage();
+  stageCanvas = el("canvas");
+  stagePl = spritePlayer(stageCanvas, anim, 64 * 8);
+  stage.prepend(stageCanvas);
+  fit();
+}
+function openViewer(list, index) { vList = list; vIndex = index; $("viewer").classList.add("open"); showItem(); }
+function closeViewer() { $("viewer").classList.remove("open"); clearStage(); }
+function findMap(key) {
+  for (const s of A.sections) for (const g of s.groups) for (const it of g.items) if (it.key === key) return [g.items, it];
+  return null;
+}
+function showItem() {
+  const it = vList[vIndex];
+  $("vname").textContent = it.name; $("vnote").textContent = it.note || "";
+  const tools = $("vtools"); tools.innerHTML = "";
+  const fitB = el("button", "vbtn", "Fit"); fitB.onclick = fit; tools.append(fitB);
+  if (it.map) {
+    const m = findMap(it.map);
+    if (m) { const b = el("button", "vbtn", "Open its arena"); b.onclick = () => openViewer(m[0], m[0].indexOf(m[1])); tools.append(b); }
+  }
+  const bottom = $("vbottom"); bottom.innerHTML = "";
+  const side = $("side"); side.innerHTML = ""; side.classList.remove("on");
+  if (it.anims && it.anims.length) {
+    showSprite(it.anims[0]);
+    it.anims.forEach((a, i) => {
+      const b = el("button", "vbtn" + (i === 0 ? " on" : ""), a.label);
+      b.onclick = () => { stagePl.set(a); fit(); bottom.querySelectorAll(".vbtn").forEach((x) => x.classList.remove("on"));
+        b.classList.add("on"); };
+      bottom.append(b);
+    });
+  } else {
+    const views = it.views && it.views.length ? it.views : [it.full || it.img];
+    showPicture(views[0], it.pixel !== false);
+    if (views.length > 1) views.forEach((v, i) => {
+      const t = el("div", "thumb" + (i === 0 ? " on" : ""));
+      const im = el("img"); im.src = v; t.append(im);
+      if (it.captions && it.captions[i]) t.append(el("span", null, it.captions[i]));
+      t.onclick = () => { showPicture(v, it.pixel !== false); bottom.querySelectorAll(".thumb").forEach((x) => x.classList.remove("on"));
+        t.classList.add("on"); };
+      bottom.append(t);
+    });
+  }
+  if (it.objects) {
+    side.classList.add("on");
+    side.append(el("h4", null, "On this map"));
+    const ul = el("ul");
+    for (const [name, n] of it.objects) { const li = el("li", null, name); li.append(el("span", null, "x" + n)); ul.append(li); }
+    side.append(ul);
+    if (it.w) side.append(el("p", null, it.w + " x " + it.h + " pixels"));
+  }
+}
+$("vclose").onclick = closeViewer;
+$("vprev").onclick = () => { vIndex = (vIndex - 1 + vList.length) % vList.length; showItem(); };
+$("vnext").onclick = () => { vIndex = (vIndex + 1) % vList.length; showItem(); };
+document.addEventListener("keydown", (e) => {
+  if (!$("viewer").classList.contains("open")) return;
+  if (e.key === "Escape") closeViewer();
+  else if (e.key === "ArrowLeft") $("vprev").click();
+  else if (e.key === "ArrowRight") $("vnext").click();
+  else if (e.key === "f" || e.key === "F") fit();
+  else if (e.key === "+" || e.key === "=") { const r = stage.getBoundingClientRect(); zoomAt(r.width / 2, r.height / 2, 1.25); }
+  else if (e.key === "-") { const r = stage.getBoundingClientRect(); zoomAt(r.width / 2, r.height / 2, 0.8); }
+});
+window.addEventListener("resize", () => { if ($("viewer").classList.contains("open")) fit(); });
+render();
+</script>
+</body>
+</html>
