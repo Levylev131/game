@@ -44,10 +44,14 @@
   .pic img { max-width: 100%; max-height: 100%; object-fit: contain; }
   .pixel { image-rendering: pixelated; }
   .pic canvas { image-rendering: pixelated; max-width: 100%; max-height: 100%; object-fit: contain; }
+  /* PDFs: a shelf of first pages; a tap opens the PDF itself */
+  a.card { color: inherit; text-decoration: none; }
+  .shelf .pic { height: auto; aspect-ratio: 17 / 22; background: #fff; border-bottom: 1px solid var(--line); }
   .info { padding: 8px 11px 10px; }
   .info b { display: block; font-size: 14px; }
   .info p { margin: 2px 0 0; color: var(--muted); font-size: 12px; display: -webkit-box; -webkit-line-clamp: 2;
             -webkit-box-orient: vertical; overflow: hidden; }
+  .shelf .info p { display: block; }
   .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
   .chip { font-size: 11px; padding: 2px 8px; border-radius: 10px; background: var(--sand2); color: var(--ink);
           border: 0; cursor: pointer; font-family: inherit; }
@@ -148,7 +152,9 @@ const A = window.ASSETS;
 const $ = (id) => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls;
   if (text != null) e.textContent = text; return e; };
-let current = A.sections[0].id;
+// The tab in the address, if there is one: levihannon.com/game/#pdfs opens on the PDFs.
+const linked = () => (A.sections.find((s) => "#" + s.id === location.hash) || {}).id;
+let current = linked() || A.sections[0].id;
 $("built").textContent = "pictures from " + A.built;
 
 // ---------- sprite strips: one clock for every animated canvas on screen
@@ -188,6 +194,7 @@ requestAnimationFrame(tick);
 // ---------- pages
 function navigate(id) {
   current = id; $("search").value = "";
+  history.replaceState(null, "", "#" + id);     // (so Back from a PDF returns to this tab)
   render();
   window.scrollTo(0, 0);
 }
@@ -200,9 +207,11 @@ function buildNav() {
     b.onclick = () => navigate(s.id);
     nav.append(b);
   }
+  const on = nav.querySelector(".on");          // (on a phone the tabs are wider than the screen: show this one)
+  nav.scrollLeft = on.offsetLeft - (nav.clientWidth - on.offsetWidth) / 2;
 }
 function card(it, list, index) {
-  const c = el("div", "card");
+  const c = el(it.pdf ? "a" : "div", "card");
   const pic = el("div", "pic");
   if (it.anims && it.anims.length) {
     const cv = el("canvas");
@@ -218,6 +227,7 @@ function card(it, list, index) {
   const info = el("div", "info");
   info.append(el("b", null, it.name));
   if (it.note) info.append(el("p", null, it.note));
+  if (it.size) info.append(el("p", null, it.size));
   if (it.anims && it.anims.length > 1) {
     const chips = el("div", "chips");
     const show = it.anims.slice(0, 6);
@@ -231,11 +241,11 @@ function card(it, list, index) {
     info.append(chips);
   }
   c.append(info);
-  c.onclick = () => openViewer(list, index);
+  if (it.pdf) c.href = it.pdf; else c.onclick = () => openViewer(list, index);
   return c;
 }
 function grid(items, wide) {
-  const g = el("div", "grid" + (wide ? " wide" : ""));
+  const g = el("div", "grid" + (items[0].pdf ? " shelf" : wide ? " wide" : ""));
   items.forEach((it, i) => g.append(card(it, items, i)));
   return g;
 }
@@ -270,6 +280,7 @@ function render() {
   });
 }
 $("search").addEventListener("input", render);
+window.addEventListener("hashchange", () => { if (linked()) navigate(linked()); });
 
 // ---------- viewer: pan + zoom for pictures and maps, big player for sprites
 let vList = [], vIndex = 0, view = { x: 0, y: 0, s: 1 }, stageImg = null, stageCanvas = null, stagePl = null;
