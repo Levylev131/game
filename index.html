@@ -44,7 +44,7 @@
   .pic img { max-width: 100%; max-height: 100%; object-fit: contain; }
   .pixel { image-rendering: pixelated; }
   .pic canvas { image-rendering: pixelated; max-width: 100%; max-height: 100%; object-fit: contain; }
-  /* PDFs: a shelf of first pages; a tap opens the PDF itself */
+  /* PDFs: a shelf of first pages; a tap opens the PDF itself in a new browser tab */
   a.card { color: inherit; text-decoration: none; }
   .shelf .pic { height: auto; aspect-ratio: 17 / 22; background: #fff; border-bottom: 1px solid var(--line); }
   .info { padding: 8px 11px 10px; }
@@ -194,7 +194,7 @@ requestAnimationFrame(tick);
 // ---------- pages
 function navigate(id) {
   current = id; $("search").value = "";
-  history.replaceState(null, "", "#" + id);     // (so Back from a PDF returns to this tab)
+  history.replaceState(null, "", "#" + id);     // (so a reload or a bookmark opens this tab again)
   render();
   window.scrollTo(0, 0);
 }
@@ -241,7 +241,7 @@ function card(it, list, index) {
     info.append(chips);
   }
   c.append(info);
-  if (it.pdf) c.href = it.pdf; else c.onclick = () => openViewer(list, index);
+  if (it.pdf) { c.href = it.pdf; c.target = "_blank"; } else c.onclick = () => openViewer(list, index);
   return c;
 }
 function grid(items, wide) {
