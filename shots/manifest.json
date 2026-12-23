@@ -1,4162 +1,5130 @@
 {
-	"maps": [
-		{
-			"biome": "Bayou",
-			"file": "map_bayou_boss.jpg",
-			"key": "bayou_boss",
-			"name": "River Landing",
-			"objects": [
-				[
-					"bayou boardwalk 26x",
-					3
-				],
-				[
-					"bayou bollard",
-					4
-				],
-				[
-					"bayou cotton bale",
-					6
-				],
-				[
-					"bayou crate",
-					4
-				],
-				[
-					"bayou cypress top",
-					3
-				],
-				[
-					"bayou cypress trunk",
-					3
-				],
-				[
-					"bayou dock piling",
-					6
-				],
-				[
-					"bayou lamp",
-					2
-				],
-				[
-					"bayou lamp post",
-					2
-				],
-				[
-					"bayou warehouse",
-					1
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Bayou",
-			"file": "map_bayou_boss_airboat.jpg",
-			"key": "bayou_boss_airboat",
-			"name": "Airboat Tours",
-			"objects": [
-				[
-					"bayou barrel",
-					2
-				],
-				[
-					"bayou boardwalk 140x",
-					1
-				],
-				[
-					"bayou boardwalk 24x",
-					1
-				],
-				[
-					"bayou crate",
-					3
-				],
-				[
-					"bayou cypress top",
-					6
-				],
-				[
-					"bayou cypress trunk",
-					6
-				],
-				[
-					"bayou dock piling",
-					2
-				],
-				[
-					"bayou fuel tank",
-					1
-				],
-				[
-					"bayou gator sign",
-					1
-				],
-				[
-					"bayou knee",
-					3
-				],
-				[
-					"bayou lily pad",
-					7
-				],
-				[
-					"bayou parked airboat",
-					2
-				],
-				[
-					"bayou shack",
-					1
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Bayou",
-			"file": "map_bayou_boss_crawdad.jpg",
-			"key": "bayou_boss_crawdad",
-			"name": "Crawfish Ponds",
-			"objects": [
-				[
-					"bayou barrel",
-					3
-				],
-				[
-					"bayou boil pot",
-					1
-				],
-				[
-					"bayou burner",
-					1
-				],
-				[
-					"bayou crawfish traps",
-					12
-				],
-				[
-					"bayou cypress top",
-					6
-				],
-				[
-					"bayou cypress trunk",
-					6
-				],
-				[
-					"bayou old truck",
-					1
-				],
-				[
-					"bayou picnic table",
-					3
-				],
-				[
-					"bayou shack",
-					1
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Bayou",
-			"file": "map_bayou_crawfish_dock.jpg",
-			"key": "bayou_crawfish_dock",
-			"name": "Crawfish Dock",
-			"objects": [
-				[
-					"bayou barrel",
-					4
-				],
-				[
-					"bayou boardwalk 20x",
-					1
-				],
-				[
-					"bayou boardwalk 24x",
-					2
-				],
-				[
-					"bayou boardwalk 520x",
-					1
-				],
-				[
-					"bayou boil pot",
-					1
-				],
-				[
-					"bayou burner",
-					1
-				],
-				[
-					"bayou crawfish traps",
-					5
-				],
-				[
-					"bayou cypress top",
-					5
-				],
-				[
-					"bayou cypress trunk",
-					5
-				],
-				[
-					"bayou knee",
-					3
-				],
-				[
-					"bayou lily pad",
-					6
-				],
-				[
-					"bayou picnic table",
-					4
-				],
-				[
-					"bayou shack",
-					2
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Bayou",
-			"file": "map_bayou_cypress_swamp.jpg",
-			"key": "bayou_cypress_swamp",
-			"name": "Cypress Swamp",
-			"objects": [
-				[
-					"bayou cypress top",
-					10
-				],
-				[
-					"bayou cypress trunk",
-					10
-				],
-				[
-					"bayou fallen log",
-					1
-				],
-				[
-					"bayou knee",
-					8
-				],
-				[
-					"bayou lily pad",
-					10
-				],
-				[
-					"bayou rowboat",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Bayou",
-			"file": "map_bayou_gator_farm.jpg",
-			"key": "bayou_gator_farm",
-			"name": "Gator Farm",
-			"objects": [
-				[
-					"bayou airboat fan",
-					2
-				],
-				[
-					"bayou boardwalk 140x",
-					1
-				],
-				[
-					"bayou boardwalk 22x",
-					1
-				],
-				[
-					"bayou boardwalk 30x",
-					1
-				],
-				[
-					"bayou cypress top",
-					4
-				],
-				[
-					"bayou cypress trunk",
-					4
-				],
-				[
-					"bayou fuel tank",
-					1
-				],
-				[
-					"bayou gator fence",
-					36
-				],
-				[
-					"bayou gator sign",
-					1
-				],
-				[
-					"bayou hay bale",
-					4
-				],
-				[
-					"bayou lily pad",
-					2
-				],
-				[
-					"bayou parked airboat",
-					2
-				],
-				[
-					"bayou shack",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Bayou",
-			"file": "map_bayou_moonshine_camp.jpg",
-			"key": "bayou_moonshine_camp",
-			"name": "Moonshine Camp",
-			"objects": [
-				[
-					"bayou barrel",
-					9
-				],
-				[
-					"bayou boardwalk 24x",
-					1
-				],
-				[
-					"bayou campfire",
-					1
-				],
-				[
-					"bayou cypress top",
-					8
-				],
-				[
-					"bayou cypress trunk",
-					8
-				],
-				[
-					"bayou jug",
-					3
-				],
-				[
-					"bayou lean to",
-					1
-				],
-				[
-					"bayou lily pad",
-					1
-				],
-				[
-					"bayou old truck",
-					1
-				],
-				[
-					"bayou shack",
-					1
-				],
-				[
-					"bayou still",
-					1
-				],
-				[
-					"bayou still coil",
-					1
-				],
-				[
-					"bayou stump",
-					2
-				],
-				[
-					"bayou wood pile",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Bonus areas",
-			"file": "map_bonus_junkyard.jpg",
-			"key": "bonus_junkyard",
-			"name": "Junkyard Smash",
-			"objects": [
-				[
-					"bonus crane arm",
-					1
-				],
-				[
-					"bonus crane mast",
-					1
-				],
-				[
-					"bonus crusher",
-					1
-				],
-				[
-					"bonus junk pile",
-					7
-				],
-				[
-					"bonus tire stack",
-					2
-				],
-				[
-					"oil drum",
-					6
-				],
-				[
-					"scrap pile",
-					5
-				],
-				[
-					"tire stack",
-					6
-				],
-				[
-					"tire stack tall",
-					4
-				]
-			],
-			"px": [
-				2320,
-				1595
-			],
-			"size_m": [
-				58.0,
-				42.0
-			]
-		},
-		{
-			"biome": "Bonus areas",
-			"file": "map_bonus_lucky_wheel.jpg",
-			"key": "bonus_lucky_wheel",
-			"name": "Lucky Wheel",
-			"objects": [
-				[
-					"bonus bunting",
-					9
-				],
-				[
-					"bonus carnival barrel",
-					11
-				],
-				[
-					"bonus striped post",
-					4
-				],
-				[
-					"bonus tent",
-					4
-				],
-				[
-					"bonus tent roof",
-					4
-				],
-				[
-					"bonus wheel base",
-					1
-				],
-				[
-					"highway clown barrel",
-					4
-				]
-			],
-			"px": [
-				1840,
-				1350
-			],
-			"size_m": [
-				46.0,
-				34.0
-			]
-		},
-		{
-			"biome": "Bonus areas",
-			"file": "map_bonus_rest_stop.jpg",
-			"key": "bonus_rest_stop",
-			"name": "Rest Stop",
-			"objects": [
-				[
-					"bonus picnic table",
-					4
-				],
-				[
-					"bonus rest sign",
-					1
-				],
-				[
-					"bonus restroom roof",
-					1
-				],
-				[
-					"bonus restrooms",
-					1
-				],
-				[
-					"bonus sign post",
-					1
-				],
-				[
-					"bonus snack stand",
-					1
-				],
-				[
-					"bonus vending",
-					2
-				],
-				[
-					"jungle bush",
-					6
-				],
-				[
-					"suburbs bench",
-					6
-				],
-				[
-					"suburbs dog house",
-					1
-				],
-				[
-					"suburbs mall lamp",
-					3
-				],
-				[
-					"suburbs mall lamp post",
-					3
-				],
-				[
-					"suburbs pond rock",
-					3
-				],
-				[
-					"suburbs trash can",
-					2
-				],
-				[
-					"suburbs tree top",
-					9
-				],
-				[
-					"suburbs tree trunk",
-					9
-				]
-			],
-			"px": [
-				2000,
-				1350
-			],
-			"size_m": [
-				50.0,
-				34.0
-			]
-		},
-		{
-			"biome": "Bonus areas",
-			"file": "map_bonus_road_trip.jpg",
-			"key": "bonus_road_trip",
-			"name": "Road-Trip Roll",
-			"objects": [
-				[
-					"bonus billboard",
-					9
-				],
-				[
-					"bonus billboard post",
-					9
-				],
-				[
-					"bonus finish flag",
-					1
-				],
-				[
-					"cyber sign pole",
-					13
-				],
-				[
-					"rock pile",
-					6
-				],
-				[
-					"rock pillar",
-					5
-				],
-				[
-					"suburbs pond rock",
-					22
-				],
-				[
-					"suburbs tree top",
-					4
-				],
-				[
-					"suburbs tree trunk",
-					4
-				]
-			],
-			"px": [
-				6400,
-				702
-			],
-			"size_m": [
-				196.0,
-				18.0
-			]
-		},
-		{
-			"biome": "Cyberpunk",
-			"file": "map_cyber_boss.jpg",
-			"key": "cyber_boss",
-			"name": "Megatower Rooftop",
-			"objects": [
-				[
-					"cyber ac unit",
-					6
-				],
-				[
-					"cyber antenna",
-					1
-				],
-				[
-					"cyber billboard legs",
-					1
-				],
-				[
-					"cyber neon sign",
-					2
-				],
-				[
-					"cyber rooftop billboard",
-					1
-				],
-				[
-					"cyber vent",
-					4
-				],
-				[
-					"cyber water tank",
-					1
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Cyberpunk",
-			"file": "map_cyber_boss_mech_truck.jpg",
-			"key": "cyber_boss_mech_truck",
-			"name": "Drone Hub",
-			"objects": [
-				[
-					"cyber drone",
-					4
-				],
-				[
-					"cyber neon sign",
-					4
-				],
-				[
-					"cyber package",
-					12
-				],
-				[
-					"cyber vending",
-					2
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Cyberpunk",
-			"file": "map_cyber_boss_robo_taxi.jpg",
-			"key": "cyber_boss_robo_taxi",
-			"name": "Charging Garage",
-			"objects": [
-				[
-					"cyber charge pad",
-					4
-				],
-				[
-					"cyber charger",
-					10
-				],
-				[
-					"cyber holo sign",
-					1
-				],
-				[
-					"cyber neon sign",
-					4
-				],
-				[
-					"cyber road sign",
-					1
-				],
-				[
-					"cyber trash bin",
-					2
-				],
-				[
-					"robo taxi",
-					10
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Cyberpunk",
-			"file": "map_cyber_neon_market.jpg",
-			"key": "cyber_neon_market",
-			"name": "Neon Market",
-			"objects": [
-				[
-					"cyber arcade",
-					1
-				],
-				[
-					"cyber capsule hotel",
-					1
-				],
-				[
-					"cyber gadget shop",
-					1
-				],
-				[
-					"cyber holo sign",
-					4
-				],
-				[
-					"cyber laser post",
-					14
-				],
-				[
-					"cyber neon sign",
-					4
-				],
-				[
-					"cyber noodle bar",
-					1
-				],
-				[
-					"cyber stall",
-					8
-				],
-				[
-					"cyber trash bin",
-					2
-				],
-				[
-					"cyber vending",
-					4
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Cyberpunk",
-			"file": "map_cyber_sky_highway.jpg",
-			"key": "cyber_sky_highway",
-			"name": "Sky-Highway",
-			"objects": [
-				[
-					"cyber barrier",
-					3
-				],
-				[
-					"cyber laser post",
-					10
-				],
-				[
-					"cyber pylon",
-					6
-				],
-				[
-					"cyber road sign",
-					2
-				],
-				[
-					"cyber sign pole",
-					2
-				]
-			],
-			"px": [
-				2800,
-				1718
-			],
-			"size_m": [
-				70.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Cyberpunk",
-			"file": "map_cyber_taxi_depot.jpg",
-			"key": "cyber_taxi_depot",
-			"name": "Robo-Taxi Depot",
-			"objects": [
-				[
-					"cyber barrier",
-					2
-				],
-				[
-					"cyber charge pad",
-					6
-				],
-				[
-					"cyber charger",
-					6
-				],
-				[
-					"cyber neon sign",
-					4
-				],
-				[
-					"cyber taxi depot",
-					1
-				],
-				[
-					"robo taxi",
-					8
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Desert",
-			"file": "map_desert_boss.jpg",
-			"key": "desert_boss",
-			"name": "Coyote's Scrapyard",
-			"objects": [
-				[
-					"car stack",
-					2
-				],
-				[
-					"car stack low",
-					1
-				],
-				[
-					"dynamite crate",
-					4
-				],
-				[
-					"oil drum",
-					2
-				],
-				[
-					"scrap pile",
-					3
-				],
-				[
-					"tire stack",
-					2
-				],
-				[
-					"tire stack tall",
-					2
-				]
-			],
-			"px": [
-				2160,
-				1963
-			],
-			"size_m": [
-				54.0,
-				54.0
-			]
-		},
-		{
-			"biome": "Desert",
-			"file": "map_desert_boss_mining.jpg",
-			"key": "desert_boss_mining",
-			"name": "Gold Rush Quarry",
-			"objects": [
-				[
-					"boulder a",
-					3
-				],
-				[
-					"boulder b",
-					3
-				],
-				[
-					"dynamite crate",
-					4
-				],
-				[
-					"mine entrance",
-					1
-				],
-				[
-					"ore cart",
-					3
-				],
-				[
-					"quarry wall",
-					4
-				],
-				[
-					"rail bumper",
-					1
-				],
-				[
-					"rail track",
-					21
-				],
-				[
-					"rock pile",
-					3
-				],
-				[
-					"timber pile",
-					2
-				],
-				[
-					"water tower",
-					1
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Desert",
-			"file": "map_desert_boss_scorpion.jpg",
-			"key": "desert_boss_scorpion",
-			"name": "Impound Lot",
-			"objects": [
-				[
-					"barrel",
-					2
-				],
-				[
-					"car stack",
-					2
-				],
-				[
-					"car stack low",
-					7
-				],
-				[
-					"oil drum",
-					3
-				],
-				[
-					"scrap pile",
-					3
-				],
-				[
-					"sheriff office",
-					1
-				],
-				[
-					"tire stack",
-					5
-				],
-				[
-					"tire stack tall",
-					2
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Desert",
-			"file": "map_desert_ghost_town.jpg",
-			"key": "desert_ghost_town",
-			"name": "Ghost Town",
-			"objects": [
-				[
-					"bank",
-					1
-				],
-				[
-					"barrel",
-					2
-				],
-				[
-					"hitching post",
-					3
-				],
-				[
-					"livery barn",
-					1
-				],
-				[
-					"saloon",
-					1
-				],
-				[
-					"sheriff office",
-					1
-				],
-				[
-					"trough",
-					1
-				],
-				[
-					"wagon",
-					1
-				],
-				[
-					"water tower",
-					1
-				]
-			],
-			"px": [
-				2320,
-				1595
-			],
-			"size_m": [
-				58.0,
-				42.0
-			]
-		},
-		{
-			"biome": "Desert",
-			"file": "map_desert_lakebed.jpg",
-			"key": "desert_lakebed",
-			"name": "Dry Lakebed",
-			"objects": [
-				[
-					"boulder a",
-					1
-				],
-				[
-					"boulder b",
-					1
-				],
-				[
-					"rock pillar",
-					4
-				]
-			],
-			"px": [
-				2000,
-				1841
-			],
-			"size_m": [
-				50.0,
-				50.0
-			]
-		},
-		{
-			"biome": "Desert",
-			"file": "map_desert_mine.jpg",
-			"key": "desert_mine",
-			"name": "Abandoned Mine",
-			"objects": [
-				[
-					"dynamite crate",
-					5
-				],
-				[
-					"mine entrance",
-					1
-				],
-				[
-					"quarry wall",
-					1
-				],
-				[
-					"rail bumper",
-					1
-				],
-				[
-					"rail track",
-					22
-				],
-				[
-					"rock pile",
-					3
-				],
-				[
-					"timber pile",
-					1
-				]
-			],
-			"px": [
-				2000,
-				1841
-			],
-			"size_m": [
-				50.0,
-				50.0
-			]
-		},
-		{
-			"biome": "Disco",
-			"file": "map_disco_boogie_street.jpg",
-			"key": "disco_boogie_street",
-			"name": "Boogie Boulevard",
-			"objects": [
-				[
-					"disco bench",
-					1
-				],
-				[
-					"disco diner",
-					1
-				],
-				[
-					"disco jukebox",
-					1
-				],
-				[
-					"disco neon lamp",
-					6
-				],
-				[
-					"disco phone booth",
-					1
-				],
-				[
-					"disco potted palm",
-					2
-				],
-				[
-					"disco record store",
-					1
-				],
-				[
-					"disco skate shop",
-					1
-				],
-				[
-					"disco speaker stack",
-					5
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Disco",
-			"file": "map_disco_boss.jpg",
-			"key": "disco_boss",
-			"name": "Disco Palace",
-			"objects": [
-				[
-					"disco booth",
-					4
-				],
-				[
-					"disco dj booth",
-					1
-				],
-				[
-					"disco mirror ball",
-					3
-				],
-				[
-					"disco speaker stack",
-					8
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Disco",
-			"file": "map_disco_boss_disco_ball.jpg",
-			"key": "disco_boss_disco_ball",
-			"name": "Mirror Ballroom",
-			"objects": [
-				[
-					"disco bar",
-					1
-				],
-				[
-					"disco booth",
-					4
-				],
-				[
-					"disco cocktail table",
-					4
-				],
-				[
-					"disco mirror ball",
-					5
-				],
-				[
-					"disco potted palm",
-					4
-				],
-				[
-					"disco speaker stack",
-					2
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Disco",
-			"file": "map_disco_boss_lowrider.jpg",
-			"key": "disco_boss_lowrider",
-			"name": "Cruise Night",
-			"objects": [
-				[
-					"disco cocktail table",
-					2
-				],
-				[
-					"disco diner",
-					1
-				],
-				[
-					"disco jukebox",
-					1
-				],
-				[
-					"disco neon lamp",
-					4
-				],
-				[
-					"disco phone booth",
-					1
-				],
-				[
-					"disco potted palm",
-					3
-				],
-				[
-					"disco record store",
-					1
-				],
-				[
-					"disco speaker stack",
-					2
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Disco",
-			"file": "map_disco_club_lot.jpg",
-			"key": "disco_club_lot",
-			"name": "Club Parking Lot",
-			"objects": [
-				[
-					"disco club front",
-					1
-				],
-				[
-					"disco neon lamp",
-					5
-				],
-				[
-					"disco potted palm",
-					2
-				],
-				[
-					"disco valet stand",
-					1
-				],
-				[
-					"disco velvet rope",
-					3
-				],
-				[
-					"stretch limo",
-					4
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Disco",
-			"file": "map_disco_dance_floor.jpg",
-			"key": "disco_dance_floor",
-			"name": "Dance Floor",
-			"objects": [
-				[
-					"disco bar",
-					1
-				],
-				[
-					"disco booth",
-					3
-				],
-				[
-					"disco cocktail table",
-					2
-				],
-				[
-					"disco dj booth",
-					1
-				],
-				[
-					"disco mirror ball",
-					3
-				],
-				[
-					"disco potted palm",
-					4
-				],
-				[
-					"disco speaker stack",
-					2
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Disco",
-			"file": "map_disco_roller_rink.jpg",
-			"key": "disco_roller_rink",
-			"name": "Roller Rink",
-			"objects": [
-				[
-					"disco arcade",
-					4
-				],
-				[
-					"disco bench",
-					4
-				],
-				[
-					"disco mirror ball",
-					3
-				],
-				[
-					"disco skate rental",
-					1
-				],
-				[
-					"disco snack bar",
-					1
-				],
-				[
-					"highway cone",
-					4
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "The Scrapyard",
-			"file": "map_final_scrapyard.jpg",
-			"key": "final_scrapyard",
-			"name": "The Scrapyard",
-			"objects": [
-				[
-					"bonus crane arm",
-					1
-				],
-				[
-					"bonus crane mast",
-					1
-				],
-				[
-					"bonus junk pile",
-					10
-				],
-				[
-					"bounce lowrider",
-					1
-				],
-				[
-					"car stack",
-					4
-				],
-				[
-					"car stack low",
-					2
-				],
-				[
-					"compact car",
-					1
-				],
-				[
-					"leaky tanker",
-					1
-				],
-				[
-					"minivan",
-					1
-				],
-				[
-					"oil drum",
-					5
-				],
-				[
-					"police suv",
-					1
-				],
-				[
-					"prospector jalopy",
-					1
-				],
-				[
-					"robo taxi",
-					1
-				],
-				[
-					"scrap pile",
-					3
-				],
-				[
-					"snowmobile",
-					1
-				],
-				[
-					"swamp buggy",
-					1
-				],
-				[
-					"tire stack",
-					6
-				],
-				[
-					"tire stack tall",
-					4
-				],
-				[
-					"tour jeep",
-					1
-				]
-			],
-			"px": [
-				2800,
-				1963
-			],
-			"size_m": [
-				70.0,
-				54.0
-			]
-		},
-		{
-			"biome": "Texas Highway",
-			"file": "map_highway_boss.jpg",
-			"key": "highway_boss",
-			"name": "Speed Trap",
-			"objects": [
-				[
-					"highway barrier",
-					3
-				],
-				[
-					"highway barrier 5z",
-					2
-				],
-				[
-					"highway billboard board",
-					1
-				],
-				[
-					"highway billboard post",
-					2
-				],
-				[
-					"highway cone cluster",
-					1
-				],
-				[
-					"highway pillar",
-					2
-				],
-				[
-					"highway radar trailer",
-					1
-				],
-				[
-					"highway speed sign",
-					1
-				],
-				[
-					"police suv",
-					3
-				]
-			],
-			"px": [
-				2400,
-				1841
-			],
-			"size_m": [
-				60.0,
-				50.0
-			]
-		},
-		{
-			"biome": "Texas Highway",
-			"file": "map_highway_boss_big_rig.jpg",
-			"key": "highway_boss_big_rig",
-			"name": "Weigh Station",
-			"objects": [
-				[
-					"big rig",
-					2
-				],
-				[
-					"highway announcer booth",
-					1
-				],
-				[
-					"highway barrier",
-					4
-				],
-				[
-					"highway billboard board",
-					1
-				],
-				[
-					"highway billboard post",
-					2
-				],
-				[
-					"highway cone",
-					4
-				],
-				[
-					"highway cone cluster",
-					3
-				],
-				[
-					"highway dumpster",
-					1
-				],
-				[
-					"highway fuel cans",
-					1
-				],
-				[
-					"highway porta potty",
-					2
-				],
-				[
-					"highway radar trailer",
-					1
-				],
-				[
-					"highway speed sign",
-					1
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Texas Highway",
-			"file": "map_highway_boss_cattle.jpg",
-			"key": "highway_boss_cattle",
-			"name": "Stockyard",
-			"objects": [
-				[
-					"highway announcer booth",
-					1
-				],
-				[
-					"highway chute",
-					1
-				],
-				[
-					"highway fence",
-					10
-				],
-				[
-					"highway hay high",
-					4
-				],
-				[
-					"highway hay low",
-					3
-				],
-				[
-					"highway pen cow",
-					4
-				],
-				[
-					"highway pen hay",
-					4
-				],
-				[
-					"highway water trough",
-					3
-				],
-				[
-					"livery barn",
-					1
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Texas Highway",
-			"file": "map_highway_construction_zone.jpg",
-			"key": "highway_construction_zone",
-			"name": "Construction Zone",
-			"objects": [
-				[
-					"highway barrel",
-					2
-				],
-				[
-					"highway bulldozer",
-					1
-				],
-				[
-					"highway cone",
-					36
-				],
-				[
-					"highway dirt mound",
-					4
-				],
-				[
-					"highway excavator",
-					1
-				],
-				[
-					"highway fuel cans",
-					1
-				],
-				[
-					"highway gas cylinders",
-					1
-				],
-				[
-					"highway pipe stack",
-					1
-				],
-				[
-					"highway planks",
-					3
-				],
-				[
-					"highway porta potty",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Texas Highway",
-			"file": "map_highway_interchange.jpg",
-			"key": "highway_interchange",
-			"name": "Interchange",
-			"objects": [
-				[
-					"barrier",
-					8
-				],
-				[
-					"connectionpillar",
-					3
-				],
-				[
-					"edgeline",
-					6
-				],
-				[
-					"gorestripe",
-					124
-				],
-				[
-					"lanedash",
-					244
-				],
-				[
-					"nosefill",
-					8
-				],
-				[
-					"outerwall",
-					10
-				],
-				[
-					"pillar",
-					120
-				],
-				[
-					"ramp",
-					8
-				],
-				[
-					"ramplane",
-					2
-				],
-				[
-					"ramplanedash",
-					22
-				],
-				[
-					"ramppillar",
-					40
-				],
-				[
-					"road",
-					2
-				],
-				[
-					"shoulderline",
-					4
-				],
-				[
-					"underdash",
-					178
-				],
-				[
-					"underroad",
-					2
-				]
-			],
-			"px": [
-				6400,
-				3232
-			],
-			"size_m": [
-				170.0,
-				102.0
-			]
-		},
-		{
-			"biome": "Texas Highway",
-			"file": "map_highway_rodeo_fairgrounds.jpg",
-			"key": "highway_rodeo_fairgrounds",
-			"name": "Rodeo Fairgrounds",
-			"objects": [
-				[
-					"highway announcer booth",
-					1
-				],
-				[
-					"highway bleacher row",
-					3
-				],
-				[
-					"highway chute",
-					6
-				],
-				[
-					"highway chute gate",
-					6
-				],
-				[
-					"highway clown barrel",
-					1
-				],
-				[
-					"highway fence",
-					48
-				],
-				[
-					"highway fireworks",
-					2
-				],
-				[
-					"highway hay high",
-					4
-				],
-				[
-					"highway hay low",
-					4
-				],
-				[
-					"highway pen cow",
-					2
-				],
-				[
-					"highway pen hay",
-					2
-				],
-				[
-					"highway race barrel",
-					3
-				],
-				[
-					"highway water trough",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Texas Highway",
-			"file": "map_highway_truck_stop.jpg",
-			"key": "highway_truck_stop",
-			"name": "Truck Stop",
-			"objects": [
-				[
-					"big rig",
-					6
-				],
-				[
-					"highway dumpster",
-					1
-				],
-				[
-					"highway propane cage",
-					1
-				],
-				[
-					"oil drum",
-					2
-				],
-				[
-					"oil tanker",
-					1
-				],
-				[
-					"tire stack",
-					3
-				],
-				[
-					"truck stop canopy post",
-					4
-				],
-				[
-					"truck stop diner",
-					1
-				],
-				[
-					"truck stop diner neon",
-					1
-				],
-				[
-					"truck stop fuel canopy",
-					1
-				],
-				[
-					"truck stop fuel pump",
-					6
-				],
-				[
-					"truck stop pole sign",
-					1
-				],
-				[
-					"truck stop pole sign board",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Ice",
-			"file": "map_ice_boss.jpg",
-			"key": "ice_boss",
-			"name": "Ice Palace",
-			"objects": [
-				[
-					"ice ice sculpture",
-					7
-				],
-				[
-					"ice lamp post",
-					4
-				],
-				[
-					"ice snowbank",
-					4
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Ice",
-			"file": "map_ice_boss_snowcat.jpg",
-			"key": "ice_boss_snowcat",
-			"name": "Terrain Park",
-			"objects": [
-				[
-					"ice hut",
-					1
-				],
-				[
-					"ice lift station",
-					1
-				],
-				[
-					"ice lift tower",
-					2
-				],
-				[
-					"ice pine",
-					6
-				],
-				[
-					"ice ski rack",
-					1
-				],
-				[
-					"ice snow cannon",
-					4
-				],
-				[
-					"ice snowman",
-					1
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Ice",
-			"file": "map_ice_boss_snowplow.jpg",
-			"key": "ice_boss_snowplow",
-			"name": "Salt Yard",
-			"objects": [
-				[
-					"highway cone",
-					3
-				],
-				[
-					"ice boulder",
-					2
-				],
-				[
-					"ice lamp post",
-					4
-				],
-				[
-					"ice pine",
-					6
-				],
-				[
-					"ice sign",
-					1
-				],
-				[
-					"ice snowbank",
-					7
-				],
-				[
-					"ice snowman",
-					1
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Ice",
-			"file": "map_ice_frozen_lake.jpg",
-			"key": "ice_frozen_lake",
-			"name": "Frozen Lake",
-			"objects": [
-				[
-					"ice boulder",
-					2
-				],
-				[
-					"ice bucket",
-					1
-				],
-				[
-					"ice cabin",
-					1
-				],
-				[
-					"ice dock",
-					1
-				],
-				[
-					"ice firewood",
-					1
-				],
-				[
-					"ice fishing shack",
-					3
-				],
-				[
-					"ice pine",
-					9
-				],
-				[
-					"ice snowman",
-					2
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Ice",
-			"file": "map_ice_hockey_rink.jpg",
-			"key": "ice_hockey_rink",
-			"name": "Hockey Rink",
-			"objects": [
-				[
-					"highway cone",
-					4
-				],
-				[
-					"ice bench",
-					2
-				],
-				[
-					"ice hockey goal",
-					2
-				],
-				[
-					"ice penalty box",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Ice",
-			"file": "map_ice_mountain_pass.jpg",
-			"key": "ice_mountain_pass",
-			"name": "Mountain Pass",
-			"objects": [
-				[
-					"ice boulder",
-					3
-				],
-				[
-					"ice firewood",
-					1
-				],
-				[
-					"ice lamp post",
-					2
-				],
-				[
-					"ice pine",
-					10
-				],
-				[
-					"ice sign",
-					1
-				],
-				[
-					"ice ski lodge",
-					1
-				],
-				[
-					"ice ski rack",
-					1
-				],
-				[
-					"ice snowbank",
-					6
-				],
-				[
-					"ice snowman",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Ice",
-			"file": "map_ice_ski_lift.jpg",
-			"key": "ice_ski_lift",
-			"name": "Ski Lift",
-			"objects": [
-				[
-					"ice boulder",
-					1
-				],
-				[
-					"ice gondola",
-					3
-				],
-				[
-					"ice hut",
-					1
-				],
-				[
-					"ice lift station",
-					1
-				],
-				[
-					"ice lift tower",
-					4
-				],
-				[
-					"ice pine",
-					7
-				],
-				[
-					"ice ski rack",
-					2
-				],
-				[
-					"ice snow cannon",
-					4
-				],
-				[
-					"ice snowman",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Jungle",
-			"file": "map_jungle_boss.jpg",
-			"key": "jungle_boss",
-			"name": "Hunting Grounds",
-			"objects": [
-				[
-					"jungle big tree",
-					7
-				],
-				[
-					"jungle hunter tent",
-					1
-				],
-				[
-					"jungle mossy rock",
-					4
-				],
-				[
-					"jungle tall grass",
-					5
-				],
-				[
-					"jungle termite mound",
-					3
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Jungle",
-			"file": "map_jungle_boss_tour_bus.jpg",
-			"key": "jungle_boss_tour_bus",
-			"name": "Scenic Overlook",
-			"objects": [
-				[
-					"jungle bush",
-					5
-				],
-				[
-					"jungle cliff",
-					1
-				],
-				[
-					"jungle fern",
-					3
-				],
-				[
-					"jungle lookout",
-					1
-				],
-				[
-					"jungle souvenir hut",
-					3
-				],
-				[
-					"jungle tall grass",
-					1
-				],
-				[
-					"jungle tour bus parked",
-					1
-				],
-				[
-					"jungle tree",
-					6
-				],
-				[
-					"jungle waterfall",
-					1
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Jungle",
-			"file": "map_jungle_boss_vine_truck.jpg",
-			"key": "jungle_boss_vine_truck",
-			"name": "Lost Highway",
-			"objects": [
-				[
-					"jungle big tree",
-					4
-				],
-				[
-					"jungle bush",
-					3
-				],
-				[
-					"jungle fern",
-					4
-				],
-				[
-					"jungle mossy rock",
-					2
-				],
-				[
-					"jungle rubble",
-					2
-				],
-				[
-					"jungle tree",
-					6
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Jungle",
-			"file": "map_jungle_logging_camp.jpg",
-			"key": "jungle_logging_camp",
-			"name": "Logging Camp",
-			"objects": [
-				[
-					"jungle axe stump",
-					1
-				],
-				[
-					"jungle bush",
-					3
-				],
-				[
-					"jungle log pile",
-					1
-				],
-				[
-					"jungle logging tree",
-					6
-				],
-				[
-					"jungle lumber",
-					2
-				],
-				[
-					"jungle sawmill",
-					1
-				],
-				[
-					"jungle shed",
-					1
-				],
-				[
-					"jungle stump",
-					6
-				],
-				[
-					"jungle tree",
-					5
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Jungle",
-			"file": "map_jungle_river.jpg",
-			"key": "jungle_river",
-			"name": "Waterfall River",
-			"objects": [
-				[
-					"jungle canoe",
-					1
-				],
-				[
-					"jungle cliff",
-					1
-				],
-				[
-					"jungle fern",
-					3
-				],
-				[
-					"jungle mossy rock",
-					6
-				],
-				[
-					"jungle rope bridge",
-					1
-				],
-				[
-					"jungle stepping stone",
-					3
-				],
-				[
-					"jungle stilt hut",
-					1
-				],
-				[
-					"jungle tree",
-					8
-				],
-				[
-					"jungle waterfall",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Jungle",
-			"file": "map_jungle_safari_lodge.jpg",
-			"key": "jungle_safari_lodge",
-			"name": "Safari Lodge",
-			"objects": [
-				[
-					"jungle acacia",
-					3
-				],
-				[
-					"jungle lodge",
-					1
-				],
-				[
-					"jungle lookout",
-					1
-				],
-				[
-					"jungle rhino gate",
-					2
-				],
-				[
-					"jungle souvenir hut",
-					3
-				],
-				[
-					"jungle tall grass",
-					4
-				],
-				[
-					"jungle termite mound",
-					3
-				],
-				[
-					"jungle tour bus parked",
-					3
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Jungle",
-			"file": "map_jungle_temple.jpg",
-			"key": "jungle_temple",
-			"name": "Ruined Temple",
-			"objects": [
-				[
-					"jungle altar",
-					1
-				],
-				[
-					"jungle broken pillar",
-					2
-				],
-				[
-					"jungle dart statue",
-					6
-				],
-				[
-					"jungle fern",
-					4
-				],
-				[
-					"jungle pillar",
-					8
-				],
-				[
-					"jungle rubble",
-					2
-				],
-				[
-					"jungle steps",
-					2
-				],
-				[
-					"jungle temple",
-					1
-				],
-				[
-					"jungle tree",
-					6
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Oil Field",
-			"file": "map_oilfield_boss.jpg",
-			"key": "oilfield_boss",
-			"name": "Tank Farm",
-			"objects": [
-				[
-					"oilfield bollard",
-					5
-				],
-				[
-					"oilfield drum",
-					4
-				],
-				[
-					"oilfield loading rack",
-					1
-				],
-				[
-					"oilfield tank",
-					6
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Oil Field",
-			"file": "map_oilfield_boss_drilling.jpg",
-			"key": "oilfield_boss_drilling",
-			"name": "Wildcat Claim",
-			"objects": [
-				[
-					"oilfield doghouse",
-					1
-				],
-				[
-					"oilfield drum",
-					7
-				],
-				[
-					"oilfield generator",
-					1
-				],
-				[
-					"oilfield old derrick",
-					2
-				],
-				[
-					"oilfield pipe stack",
-					4
-				],
-				[
-					"oilfield work pickup",
-					2
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Oil Field",
-			"file": "map_oilfield_boss_limo.jpg",
-			"key": "oilfield_boss_limo",
-			"name": "The Baron's Estate",
-			"objects": [
-				[
-					"oilfield pumpjack",
-					2
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Oil Field",
-			"file": "map_oilfield_drill_site.jpg",
-			"key": "oilfield_drill_site",
-			"name": "Drill Site",
-			"objects": [
-				[
-					"oilfield derrick",
-					1
-				],
-				[
-					"oilfield doghouse",
-					1
-				],
-				[
-					"oilfield drum",
-					5
-				],
-				[
-					"oilfield generator",
-					2
-				],
-				[
-					"oilfield pipe rack",
-					2
-				],
-				[
-					"oilfield work pickup",
-					2
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Oil Field",
-			"file": "map_oilfield_gusher_site.jpg",
-			"key": "oilfield_gusher_site",
-			"name": "Gusher Site",
-			"objects": [
-				[
-					"oilfield drum",
-					5
-				],
-				[
-					"oilfield flare pipe",
-					2
-				],
-				[
-					"oilfield old derrick",
-					1
-				],
-				[
-					"oilfield pipe stack",
-					3
-				],
-				[
-					"oilfield shed",
-					1
-				],
-				[
-					"oilfield wellhead",
-					5
-				],
-				[
-					"oilfield work pickup",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Oil Field",
-			"file": "map_oilfield_pumpjack_field.jpg",
-			"key": "oilfield_pumpjack_field",
-			"name": "Pumpjack Field",
-			"objects": [
-				[
-					"oilfield drum",
-					7
-				],
-				[
-					"oilfield flare pipe",
-					4
-				],
-				[
-					"oilfield pumpjack",
-					6
-				],
-				[
-					"oilfield shed",
-					1
-				],
-				[
-					"oilfield tank",
-					2
-				],
-				[
-					"oilfield work pickup",
-					1
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Oil Field",
-			"file": "map_oilfield_refinery.jpg",
-			"key": "oilfield_refinery",
-			"name": "Refinery",
-			"objects": [
-				[
-					"oilfield drum",
-					9
-				],
-				[
-					"oilfield flare stack",
-					1
-				],
-				[
-					"oilfield pipe run",
-					6
-				],
-				[
-					"oilfield tank",
-					4
-				],
-				[
-					"oilfield tower",
-					3
-				],
-				[
-					"oilfield valve",
-					6
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Suburbs",
-			"file": "map_suburbs_boss.jpg",
-			"key": "suburbs_boss",
-			"name": "Trash Day",
-			"objects": [
-				[
-					"suburbs fence",
-					10
-				],
-				[
-					"suburbs house blue",
-					1
-				],
-				[
-					"suburbs house lilac",
-					1
-				],
-				[
-					"suburbs house mint",
-					1
-				],
-				[
-					"suburbs house peach",
-					1
-				],
-				[
-					"suburbs house yellow",
-					1
-				],
-				[
-					"suburbs mailbox",
-					4
-				],
-				[
-					"suburbs roof blue",
-					1
-				],
-				[
-					"suburbs roof lilac",
-					1
-				],
-				[
-					"suburbs roof mint",
-					1
-				],
-				[
-					"suburbs roof peach",
-					1
-				],
-				[
-					"suburbs roof yellow",
-					1
-				],
-				[
-					"suburbs trash can",
-					16
-				],
-				[
-					"suburbs tree top",
-					3
-				],
-				[
-					"suburbs tree trunk",
-					3
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Suburbs",
-			"file": "map_suburbs_boss_hoa.jpg",
-			"key": "suburbs_boss_hoa",
-			"name": "Perfect Lawn Estates",
-			"objects": [
-				[
-					"suburbs clubhouse",
-					1
-				],
-				[
-					"suburbs fence",
-					8
-				],
-				[
-					"suburbs flag",
-					1
-				],
-				[
-					"suburbs flag pole",
-					1
-				],
-				[
-					"suburbs house mint",
-					1
-				],
-				[
-					"suburbs house yellow",
-					1
-				],
-				[
-					"suburbs mailbox",
-					2
-				],
-				[
-					"suburbs roof mint",
-					1
-				],
-				[
-					"suburbs roof yellow",
-					1
-				],
-				[
-					"suburbs sprinkler",
-					14
-				],
-				[
-					"suburbs tree top",
-					4
-				],
-				[
-					"suburbs tree trunk",
-					4
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Suburbs",
-			"file": "map_suburbs_boss_ice_cream.jpg",
-			"key": "suburbs_boss_ice_cream",
-			"name": "Sunny Side Park",
-			"objects": [
-				[
-					"bonus picnic table",
-					3
-				],
-				[
-					"bonus tent",
-					1
-				],
-				[
-					"bonus tent roof",
-					1
-				],
-				[
-					"suburbs bench",
-					3
-				],
-				[
-					"suburbs jungle gym",
-					1
-				],
-				[
-					"suburbs pond",
-					1
-				],
-				[
-					"suburbs pond rock",
-					1
-				],
-				[
-					"suburbs slide",
-					1
-				],
-				[
-					"suburbs swing bar",
-					1
-				],
-				[
-					"suburbs swing post",
-					2
-				],
-				[
-					"suburbs trash can",
-					3
-				],
-				[
-					"suburbs tree top",
-					6
-				],
-				[
-					"suburbs tree trunk",
-					6
-				]
-			],
-			"px": [
-				2800,
-				1779
-			],
-			"size_m": [
-				70.0,
-				48.0
-			]
-		},
-		{
-			"biome": "Suburbs",
-			"file": "map_suburbs_cul_de_sac.jpg",
-			"key": "suburbs_cul_de_sac",
-			"name": "Cul-de-sac",
-			"objects": [
-				[
-					"suburbs cul de sac island",
-					1
-				],
-				[
-					"suburbs dog house",
-					3
-				],
-				[
-					"suburbs fence",
-					12
-				],
-				[
-					"suburbs house blue",
-					1
-				],
-				[
-					"suburbs house lilac",
-					1
-				],
-				[
-					"suburbs house mint",
-					1
-				],
-				[
-					"suburbs house pink",
-					1
-				],
-				[
-					"suburbs house yellow",
-					1
-				],
-				[
-					"suburbs mailbox",
-					5
-				],
-				[
-					"suburbs roof blue",
-					1
-				],
-				[
-					"suburbs roof lilac",
-					1
-				],
-				[
-					"suburbs roof mint",
-					1
-				],
-				[
-					"suburbs roof pink",
-					1
-				],
-				[
-					"suburbs roof yellow",
-					1
-				],
-				[
-					"suburbs sprinkler",
-					6
-				],
-				[
-					"suburbs trash can",
-					5
-				],
-				[
-					"suburbs tree top",
-					4
-				],
-				[
-					"suburbs tree trunk",
-					4
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Suburbs",
-			"file": "map_suburbs_golf_course.jpg",
-			"key": "suburbs_golf_course",
-			"name": "Golf Course",
-			"objects": [
-				[
-					"suburbs ball washer",
-					1
-				],
-				[
-					"suburbs bench",
-					1
-				],
-				[
-					"suburbs clubhouse",
-					1
-				],
-				[
-					"suburbs flag",
-					1
-				],
-				[
-					"suburbs flag pole",
-					1
-				],
-				[
-					"suburbs pond",
-					1
-				],
-				[
-					"suburbs pond rock",
-					1
-				],
-				[
-					"suburbs tee marker",
-					2
-				],
-				[
-					"suburbs tree top",
-					6
-				],
-				[
-					"suburbs tree trunk",
-					6
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Suburbs",
-			"file": "map_suburbs_school_pickup.jpg",
-			"key": "suburbs_school_pickup",
-			"name": "School Pickup Line",
-			"objects": [
-				[
-					"suburbs bench",
-					2
-				],
-				[
-					"suburbs bike rack",
-					2
-				],
-				[
-					"suburbs flag",
-					1
-				],
-				[
-					"suburbs flag pole",
-					1
-				],
-				[
-					"suburbs jungle gym",
-					1
-				],
-				[
-					"suburbs parked minivan",
-					3
-				],
-				[
-					"suburbs school",
-					1
-				],
-				[
-					"suburbs slide",
-					1
-				],
-				[
-					"suburbs swing bar",
-					1
-				],
-				[
-					"suburbs swing post",
-					2
-				],
-				[
-					"suburbs trash can",
-					1
-				],
-				[
-					"suburbs tree top",
-					4
-				],
-				[
-					"suburbs tree trunk",
-					4
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		},
-		{
-			"biome": "Suburbs",
-			"file": "map_suburbs_strip_mall.jpg",
-			"key": "suburbs_strip_mall",
-			"name": "Strip Mall Lot",
-			"objects": [
-				[
-					"suburbs cart corral",
-					2
-				],
-				[
-					"suburbs mall island",
-					2
-				],
-				[
-					"suburbs mall lamp",
-					4
-				],
-				[
-					"suburbs mall lamp post",
-					4
-				],
-				[
-					"suburbs parked sedan",
-					10
-				],
-				[
-					"suburbs shopping cart",
-					4
-				],
-				[
-					"suburbs speed bump",
-					4
-				],
-				[
-					"suburbs strip mall",
-					1
-				],
-				[
-					"suburbs tree top",
-					2
-				],
-				[
-					"suburbs tree trunk",
-					2
-				]
-			],
-			"px": [
-				2640,
-				1718
-			],
-			"size_m": [
-				66.0,
-				46.0
-			]
-		}
-	],
-	"outfits": [
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_bandana_red_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_bandana_red_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Bandanas",
-			"key": "bandana_red",
-			"name": "Red",
-			"note": "",
-			"price": 0
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_bandana_sky_blue_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_bandana_sky_blue_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Bandanas",
-			"key": "bandana_sky_blue",
-			"name": "Sky blue",
-			"note": "",
-			"price": 10
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_bandana_lime_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_bandana_lime_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Bandanas",
-			"key": "bandana_lime",
-			"name": "Lime",
-			"note": "",
-			"price": 10
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_bandana_purple_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_bandana_purple_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Bandanas",
-			"key": "bandana_purple",
-			"name": "Purple",
-			"note": "",
-			"price": 10
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_bandana_charcoal_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_bandana_charcoal_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Bandanas",
-			"key": "bandana_charcoal",
-			"name": "Charcoal",
-			"note": "",
-			"price": 16
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_bandana_teal_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_bandana_teal_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Bandanas",
-			"key": "bandana_teal",
-			"name": "Teal",
-			"note": "",
-			"price": 16
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_bandana_hot_pink_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_bandana_hot_pink_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Bandanas",
-			"key": "bandana_hot_pink",
-			"name": "Hot pink",
-			"note": "",
-			"price": 16
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_bandana_gold_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_bandana_gold_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Bandanas",
-			"key": "bandana_gold",
-			"name": "Gold",
-			"note": "",
-			"price": 30
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_shell_sandstone_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_shell_sandstone_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Shell paint",
-			"key": "shell_sandstone",
-			"name": "Sandstone",
-			"note": "",
-			"price": 0
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_shell_rust_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_shell_rust_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Shell paint",
-			"key": "shell_rust",
-			"name": "Rust",
-			"note": "",
-			"price": 20
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_shell_cactus_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_shell_cactus_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Shell paint",
-			"key": "shell_cactus",
-			"name": "Cactus",
-			"note": "",
-			"price": 30
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_shell_bubblegum_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_shell_bubblegum_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Shell paint",
-			"key": "shell_bubblegum",
-			"name": "Bubblegum",
-			"note": "",
-			"price": 30
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_shell_midnight_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_shell_midnight_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Shell paint",
-			"key": "shell_midnight",
-			"name": "Midnight",
-			"note": "",
-			"price": 40
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_shell_chrome_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_shell_chrome_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Shell paint",
-			"key": "shell_chrome",
-			"name": "Chrome",
-			"note": "",
-			"price": 50
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_shell_gold_plated_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_shell_gold_plated_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Shell paint",
-			"key": "shell_gold_plated",
-			"name": "Gold plated",
-			"note": "",
-			"price": 80
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_hat_none_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_hat_none_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Hats",
-			"key": "hat_none",
-			"name": "No hat",
-			"note": "",
-			"price": 0
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_hat_cowboy_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_hat_cowboy_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Hats",
-			"key": "hat_cowboy",
-			"name": "Cowboy hat",
-			"note": "",
-			"price": 60
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_hat_trucker_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_hat_trucker_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Hats",
-			"key": "hat_trucker",
-			"name": "Trucker cap",
-			"note": "",
-			"price": 40
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_hat_trucker_back_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_hat_trucker_back_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Hats",
-			"key": "hat_trucker_back",
-			"name": "Trucker cap (backwards)",
-			"note": "",
-			"price": 40
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_look_cowboy_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_look_cowboy_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Whole looks (Suit Up)",
-			"key": "look_cowboy",
-			"name": "Cowboy Dillo",
-			"note": "Heatwave lasts 50% longer",
-			"price": 40
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_look_trucker_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_look_trucker_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Whole looks (Suit Up)",
-			"key": "look_trucker",
-			"name": "Trucker Dillo",
-			"note": "Road Rage lasts 50% longer",
-			"price": 50
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_look_suburban_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_look_suburban_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Whole looks (Suit Up)",
-			"key": "look_suburban",
-			"name": "Suburban Dillo",
-			"note": "Sugar Rush lasts 50% longer",
-			"price": 60
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_look_swamp_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_look_swamp_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Whole looks (Suit Up)",
-			"key": "look_swamp",
-			"name": "Swamp Dillo",
-			"note": "Gator Mode lasts 50% longer",
-			"price": 70
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_look_roughneck_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_look_roughneck_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Whole looks (Suit Up)",
-			"key": "look_roughneck",
-			"name": "Roughneck Dillo",
-			"note": "Gusher lasts 50% longer",
-			"price": 80
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_look_frosty_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_look_frosty_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Whole looks (Suit Up)",
-			"key": "look_frosty",
-			"name": "Frosty Dillo",
-			"note": "Avalanche lasts 50% longer",
-			"price": 90
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_look_explorer_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_look_explorer_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Whole looks (Suit Up)",
-			"key": "look_explorer",
-			"name": "Explorer Dillo",
-			"note": "Wild Mode lasts 50% longer",
-			"price": 100
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_look_disco_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_look_disco_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Whole looks (Suit Up)",
-			"key": "look_disco",
-			"name": "Disco Dillo",
-			"note": "Dance Fever lasts 50% longer",
-			"price": 110
-		},
-		{
-			"anims": {
-				"idle": {
-					"file": "outfit_look_cyber_idle.png",
-					"fps": 6.0,
-					"frames": 4
-				},
-				"walk": {
-					"file": "outfit_look_cyber_walk.png",
-					"fps": 10.0,
-					"frames": 6
-				}
-			},
-			"group": "Whole looks (Suit Up)",
-			"key": "look_cyber",
-			"name": "Cyber Dillo",
-			"note": "Overclock lasts 50% longer",
-			"price": 120
-		}
-	],
-	"scenes": [
-		{
-			"file": "scene_title_1.jpg",
-			"group": "Title screen",
-			"key": "title_1",
-			"name": "Title screen",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_title_2.jpg",
-			"group": "Title screen",
-			"key": "title_2",
-			"name": "Title screen (a little later)",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_burrow_start.jpg",
-			"group": "The Burrow",
-			"key": "burrow_start",
-			"name": "The Burrow (where you land)",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_burrow_overview.jpg",
-			"group": "From above",
-			"key": "burrow_overview",
-			"name": "The Burrow from above",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_burrow_grandpa.jpg",
-			"group": "The Burrow",
-			"key": "burrow_grandpa",
-			"name": "Grandpa's Goods",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_burrow_tailor.jpg",
-			"group": "The Burrow",
-			"key": "burrow_tailor",
-			"name": "Crow Tailor",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_burrow_sheriff.jpg",
-			"group": "The Burrow",
-			"key": "burrow_sheriff",
-			"name": "Sheriff's Bounties",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_burrow_seed_bait.jpg",
-			"group": "The Burrow",
-			"key": "burrow_seed_bait",
-			"name": "Seed & Bait",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_burrow_mole_digs.jpg",
-			"group": "The Burrow",
-			"key": "burrow_mole_digs",
-			"name": "Mole's Digs",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_grandpa_room.jpg",
-			"group": "Burrow rooms",
-			"key": "grandpa_room",
-			"name": "Grandpa Room",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_grandpa_room_overview.jpg",
-			"group": "From above",
-			"key": "grandpa_room_overview",
-			"name": "Grandpa Room from above",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_tailor_room.jpg",
-			"group": "Burrow rooms",
-			"key": "tailor_room",
-			"name": "Tailor Room",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_tailor_room_overview.jpg",
-			"group": "From above",
-			"key": "tailor_room_overview",
-			"name": "Tailor Room from above",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_sheriff_room.jpg",
-			"group": "Burrow rooms",
-			"key": "sheriff_room",
-			"name": "Sheriff Room",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_sheriff_room_overview.jpg",
-			"group": "From above",
-			"key": "sheriff_room_overview",
-			"name": "Sheriff Room from above",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_seed_room.jpg",
-			"group": "Burrow rooms",
-			"key": "seed_room",
-			"name": "Seed Room",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_seed_room_overview.jpg",
-			"group": "From above",
-			"key": "seed_room_overview",
-			"name": "Seed Room from above",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_mole_room.jpg",
-			"group": "Burrow rooms",
-			"key": "mole_room",
-			"name": "Mole Room",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_mole_room_overview.jpg",
-			"group": "From above",
-			"key": "mole_room_overview",
-			"name": "Mole Room from above",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_game_room.jpg",
-			"group": "Burrow rooms",
-			"key": "game_room",
-			"name": "Game Room",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_game_room_overview.jpg",
-			"group": "From above",
-			"key": "game_room_overview",
-			"name": "Game Room from above",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_trophy_hall.jpg",
-			"group": "Burrow rooms",
-			"key": "trophy_hall",
-			"name": "Trophy Hall",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_trophy_hall_overview.jpg",
-			"group": "From above",
-			"key": "trophy_hall_overview",
-			"name": "Trophy Hall from above",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_mud_spa.jpg",
-			"group": "Burrow rooms",
-			"key": "mud_spa",
-			"name": "Mud Spa",
-			"px": [
-				1920,
-				1080
-			]
-		},
-		{
-			"file": "scene_mud_spa_overview.jpg",
-			"group": "From above",
-			"key": "mud_spa_overview",
-			"name": "Mud Spa from above",
-			"px": [
-				1920,
-				1080
-			]
-		}
-	]
+ "cars": [
+  {
+   "biome": "bayou",
+   "car": "ambulance",
+   "views": {
+    "front": "car_bayou_ambulance_front.jpg",
+    "front34": "car_bayou_ambulance_front34.jpg",
+    "rear34": "car_bayou_ambulance_rear34.jpg",
+    "side": "car_bayou_ambulance_side.jpg"
+   }
+  },
+  {
+   "biome": "bayou",
+   "car": "bubble_car",
+   "views": {
+    "front34": "car_bayou_bubble_car_front34.jpg"
+   }
+  },
+  {
+   "biome": "bayou",
+   "car": "chopper",
+   "views": {
+    "front": "car_bayou_chopper_front.jpg",
+    "front34": "car_bayou_chopper_front34.jpg",
+    "rear34": "car_bayou_chopper_rear34.jpg",
+    "side": "car_bayou_chopper_side.jpg"
+   }
+  },
+  {
+   "biome": "bayou",
+   "car": "compact_car",
+   "views": {
+    "front": "car_bayou_compact_car_front.jpg",
+    "front34": "car_bayou_compact_car_front34.jpg",
+    "rear34": "car_bayou_compact_car_rear34.jpg",
+    "side": "car_bayou_compact_car_side.jpg"
+   }
+  },
+  {
+   "biome": "bayou",
+   "car": "compact_cherry",
+   "views": {
+    "front34": "car_bayou_compact_cherry_front34.jpg"
+   }
+  },
+  {
+   "biome": "bayou",
+   "car": "compact_lilac",
+   "views": {
+    "front34": "car_bayou_compact_lilac_front34.jpg"
+   }
+  },
+  {
+   "biome": "bayou",
+   "car": "dune_buggy",
+   "views": {
+    "front": "car_bayou_dune_buggy_front.jpg",
+    "front34": "car_bayou_dune_buggy_front34.jpg",
+    "rear34": "car_bayou_dune_buggy_rear34.jpg",
+    "side": "car_bayou_dune_buggy_side.jpg"
+   }
+  },
+  {
+   "biome": "bayou",
+   "car": "sheriff_car",
+   "views": {
+    "front": "car_bayou_sheriff_car_front.jpg",
+    "front34": "car_bayou_sheriff_car_front34.jpg",
+    "rear34": "car_bayou_sheriff_car_rear34.jpg",
+    "side": "car_bayou_sheriff_car_side.jpg"
+   }
+  },
+  {
+   "biome": "bayou",
+   "car": "station_wagon",
+   "views": {
+    "front": "car_bayou_station_wagon_front.jpg",
+    "front34": "car_bayou_station_wagon_front34.jpg",
+    "rear34": "car_bayou_station_wagon_rear34.jpg",
+    "side": "car_bayou_station_wagon_side.jpg"
+   }
+  },
+  {
+   "biome": "bayou",
+   "car": "tow_truck",
+   "views": {
+    "front": "car_bayou_tow_truck_front.jpg",
+    "front34": "car_bayou_tow_truck_front34.jpg",
+    "rear34": "car_bayou_tow_truck_rear34.jpg",
+    "side": "car_bayou_tow_truck_side.jpg"
+   }
+  },
+  {
+   "biome": "cyberpunk",
+   "car": "ambulance",
+   "views": {
+    "front": "car_cyberpunk_ambulance_front.jpg",
+    "front34": "car_cyberpunk_ambulance_front34.jpg",
+    "rear34": "car_cyberpunk_ambulance_rear34.jpg",
+    "side": "car_cyberpunk_ambulance_side.jpg"
+   }
+  },
+  {
+   "biome": "cyberpunk",
+   "car": "bubble_car",
+   "views": {
+    "front34": "car_cyberpunk_bubble_car_front34.jpg"
+   }
+  },
+  {
+   "biome": "cyberpunk",
+   "car": "chopper",
+   "views": {
+    "front": "car_cyberpunk_chopper_front.jpg",
+    "front34": "car_cyberpunk_chopper_front34.jpg",
+    "rear34": "car_cyberpunk_chopper_rear34.jpg",
+    "side": "car_cyberpunk_chopper_side.jpg"
+   }
+  },
+  {
+   "biome": "cyberpunk",
+   "car": "compact_car",
+   "views": {
+    "front": "car_cyberpunk_compact_car_front.jpg",
+    "front34": "car_cyberpunk_compact_car_front34.jpg",
+    "rear34": "car_cyberpunk_compact_car_rear34.jpg",
+    "side": "car_cyberpunk_compact_car_side.jpg"
+   }
+  },
+  {
+   "biome": "cyberpunk",
+   "car": "compact_cherry",
+   "views": {
+    "front34": "car_cyberpunk_compact_cherry_front34.jpg"
+   }
+  },
+  {
+   "biome": "cyberpunk",
+   "car": "compact_lilac",
+   "views": {
+    "front34": "car_cyberpunk_compact_lilac_front34.jpg"
+   }
+  },
+  {
+   "biome": "cyberpunk",
+   "car": "dune_buggy",
+   "views": {
+    "front": "car_cyberpunk_dune_buggy_front.jpg",
+    "front34": "car_cyberpunk_dune_buggy_front34.jpg",
+    "rear34": "car_cyberpunk_dune_buggy_rear34.jpg",
+    "side": "car_cyberpunk_dune_buggy_side.jpg"
+   }
+  },
+  {
+   "biome": "cyberpunk",
+   "car": "sheriff_car",
+   "views": {
+    "front": "car_cyberpunk_sheriff_car_front.jpg",
+    "front34": "car_cyberpunk_sheriff_car_front34.jpg",
+    "rear34": "car_cyberpunk_sheriff_car_rear34.jpg",
+    "side": "car_cyberpunk_sheriff_car_side.jpg"
+   }
+  },
+  {
+   "biome": "cyberpunk",
+   "car": "station_wagon",
+   "views": {
+    "front": "car_cyberpunk_station_wagon_front.jpg",
+    "front34": "car_cyberpunk_station_wagon_front34.jpg",
+    "rear34": "car_cyberpunk_station_wagon_rear34.jpg",
+    "side": "car_cyberpunk_station_wagon_side.jpg"
+   }
+  },
+  {
+   "biome": "cyberpunk",
+   "car": "tow_truck",
+   "views": {
+    "front": "car_cyberpunk_tow_truck_front.jpg",
+    "front34": "car_cyberpunk_tow_truck_front34.jpg",
+    "rear34": "car_cyberpunk_tow_truck_rear34.jpg",
+    "side": "car_cyberpunk_tow_truck_side.jpg"
+   }
+  },
+  {
+   "biome": "disco",
+   "car": "ambulance",
+   "views": {
+    "front": "car_disco_ambulance_front.jpg",
+    "front34": "car_disco_ambulance_front34.jpg",
+    "rear34": "car_disco_ambulance_rear34.jpg",
+    "side": "car_disco_ambulance_side.jpg"
+   }
+  },
+  {
+   "biome": "disco",
+   "car": "bubble_car",
+   "views": {
+    "front34": "car_disco_bubble_car_front34.jpg"
+   }
+  },
+  {
+   "biome": "disco",
+   "car": "chopper",
+   "views": {
+    "front": "car_disco_chopper_front.jpg",
+    "front34": "car_disco_chopper_front34.jpg",
+    "rear34": "car_disco_chopper_rear34.jpg",
+    "side": "car_disco_chopper_side.jpg"
+   }
+  },
+  {
+   "biome": "disco",
+   "car": "compact_car",
+   "views": {
+    "front": "car_disco_compact_car_front.jpg",
+    "front34": "car_disco_compact_car_front34.jpg",
+    "rear34": "car_disco_compact_car_rear34.jpg",
+    "side": "car_disco_compact_car_side.jpg"
+   }
+  },
+  {
+   "biome": "disco",
+   "car": "compact_cherry",
+   "views": {
+    "front34": "car_disco_compact_cherry_front34.jpg"
+   }
+  },
+  {
+   "biome": "disco",
+   "car": "compact_lilac",
+   "views": {
+    "front34": "car_disco_compact_lilac_front34.jpg"
+   }
+  },
+  {
+   "biome": "disco",
+   "car": "dune_buggy",
+   "views": {
+    "front": "car_disco_dune_buggy_front.jpg",
+    "front34": "car_disco_dune_buggy_front34.jpg",
+    "rear34": "car_disco_dune_buggy_rear34.jpg",
+    "side": "car_disco_dune_buggy_side.jpg"
+   }
+  },
+  {
+   "biome": "disco",
+   "car": "sheriff_car",
+   "views": {
+    "front": "car_disco_sheriff_car_front.jpg",
+    "front34": "car_disco_sheriff_car_front34.jpg",
+    "rear34": "car_disco_sheriff_car_rear34.jpg",
+    "side": "car_disco_sheriff_car_side.jpg"
+   }
+  },
+  {
+   "biome": "disco",
+   "car": "station_wagon",
+   "views": {
+    "front": "car_disco_station_wagon_front.jpg",
+    "front34": "car_disco_station_wagon_front34.jpg",
+    "rear34": "car_disco_station_wagon_rear34.jpg",
+    "side": "car_disco_station_wagon_side.jpg"
+   }
+  },
+  {
+   "biome": "disco",
+   "car": "tow_truck",
+   "views": {
+    "front": "car_disco_tow_truck_front.jpg",
+    "front34": "car_disco_tow_truck_front34.jpg",
+    "rear34": "car_disco_tow_truck_rear34.jpg",
+    "side": "car_disco_tow_truck_side.jpg"
+   }
+  },
+  {
+   "biome": "highway",
+   "car": "ambulance",
+   "views": {
+    "front": "car_highway_ambulance_front.jpg",
+    "front34": "car_highway_ambulance_front34.jpg",
+    "rear34": "car_highway_ambulance_rear34.jpg",
+    "side": "car_highway_ambulance_side.jpg"
+   }
+  },
+  {
+   "biome": "highway",
+   "car": "bubble_car",
+   "views": {
+    "front34": "car_highway_bubble_car_front34.jpg"
+   }
+  },
+  {
+   "biome": "highway",
+   "car": "chopper",
+   "views": {
+    "front": "car_highway_chopper_front.jpg",
+    "front34": "car_highway_chopper_front34.jpg",
+    "rear34": "car_highway_chopper_rear34.jpg",
+    "side": "car_highway_chopper_side.jpg"
+   }
+  },
+  {
+   "biome": "highway",
+   "car": "compact_car",
+   "views": {
+    "front": "car_highway_compact_car_front.jpg",
+    "front34": "car_highway_compact_car_front34.jpg",
+    "rear34": "car_highway_compact_car_rear34.jpg",
+    "side": "car_highway_compact_car_side.jpg"
+   }
+  },
+  {
+   "biome": "highway",
+   "car": "compact_cherry",
+   "views": {
+    "front34": "car_highway_compact_cherry_front34.jpg"
+   }
+  },
+  {
+   "biome": "highway",
+   "car": "compact_lilac",
+   "views": {
+    "front34": "car_highway_compact_lilac_front34.jpg"
+   }
+  },
+  {
+   "biome": "highway",
+   "car": "dune_buggy",
+   "views": {
+    "front": "car_highway_dune_buggy_front.jpg",
+    "front34": "car_highway_dune_buggy_front34.jpg",
+    "rear34": "car_highway_dune_buggy_rear34.jpg",
+    "side": "car_highway_dune_buggy_side.jpg"
+   }
+  },
+  {
+   "biome": "highway",
+   "car": "sheriff_car",
+   "views": {
+    "front": "car_highway_sheriff_car_front.jpg",
+    "front34": "car_highway_sheriff_car_front34.jpg",
+    "rear34": "car_highway_sheriff_car_rear34.jpg",
+    "side": "car_highway_sheriff_car_side.jpg"
+   }
+  },
+  {
+   "biome": "highway",
+   "car": "station_wagon",
+   "views": {
+    "front": "car_highway_station_wagon_front.jpg",
+    "front34": "car_highway_station_wagon_front34.jpg",
+    "rear34": "car_highway_station_wagon_rear34.jpg",
+    "side": "car_highway_station_wagon_side.jpg"
+   }
+  },
+  {
+   "biome": "highway",
+   "car": "tow_truck",
+   "views": {
+    "front": "car_highway_tow_truck_front.jpg",
+    "front34": "car_highway_tow_truck_front34.jpg",
+    "rear34": "car_highway_tow_truck_rear34.jpg",
+    "side": "car_highway_tow_truck_side.jpg"
+   }
+  },
+  {
+   "biome": "ice",
+   "car": "ambulance",
+   "views": {
+    "front": "car_ice_ambulance_front.jpg",
+    "front34": "car_ice_ambulance_front34.jpg",
+    "rear34": "car_ice_ambulance_rear34.jpg",
+    "side": "car_ice_ambulance_side.jpg"
+   }
+  },
+  {
+   "biome": "ice",
+   "car": "bubble_car",
+   "views": {
+    "front34": "car_ice_bubble_car_front34.jpg"
+   }
+  },
+  {
+   "biome": "ice",
+   "car": "chopper",
+   "views": {
+    "front": "car_ice_chopper_front.jpg",
+    "front34": "car_ice_chopper_front34.jpg",
+    "rear34": "car_ice_chopper_rear34.jpg",
+    "side": "car_ice_chopper_side.jpg"
+   }
+  },
+  {
+   "biome": "ice",
+   "car": "compact_car",
+   "views": {
+    "front": "car_ice_compact_car_front.jpg",
+    "front34": "car_ice_compact_car_front34.jpg",
+    "rear34": "car_ice_compact_car_rear34.jpg",
+    "side": "car_ice_compact_car_side.jpg"
+   }
+  },
+  {
+   "biome": "ice",
+   "car": "compact_cherry",
+   "views": {
+    "front34": "car_ice_compact_cherry_front34.jpg"
+   }
+  },
+  {
+   "biome": "ice",
+   "car": "compact_lilac",
+   "views": {
+    "front34": "car_ice_compact_lilac_front34.jpg"
+   }
+  },
+  {
+   "biome": "ice",
+   "car": "dune_buggy",
+   "views": {
+    "front": "car_ice_dune_buggy_front.jpg",
+    "front34": "car_ice_dune_buggy_front34.jpg",
+    "rear34": "car_ice_dune_buggy_rear34.jpg",
+    "side": "car_ice_dune_buggy_side.jpg"
+   }
+  },
+  {
+   "biome": "ice",
+   "car": "sheriff_car",
+   "views": {
+    "front": "car_ice_sheriff_car_front.jpg",
+    "front34": "car_ice_sheriff_car_front34.jpg",
+    "rear34": "car_ice_sheriff_car_rear34.jpg",
+    "side": "car_ice_sheriff_car_side.jpg"
+   }
+  },
+  {
+   "biome": "ice",
+   "car": "station_wagon",
+   "views": {
+    "front": "car_ice_station_wagon_front.jpg",
+    "front34": "car_ice_station_wagon_front34.jpg",
+    "rear34": "car_ice_station_wagon_rear34.jpg",
+    "side": "car_ice_station_wagon_side.jpg"
+   }
+  },
+  {
+   "biome": "ice",
+   "car": "tow_truck",
+   "views": {
+    "front": "car_ice_tow_truck_front.jpg",
+    "front34": "car_ice_tow_truck_front34.jpg",
+    "rear34": "car_ice_tow_truck_rear34.jpg",
+    "side": "car_ice_tow_truck_side.jpg"
+   }
+  },
+  {
+   "biome": "jungle",
+   "car": "ambulance",
+   "views": {
+    "front": "car_jungle_ambulance_front.jpg",
+    "front34": "car_jungle_ambulance_front34.jpg",
+    "rear34": "car_jungle_ambulance_rear34.jpg",
+    "side": "car_jungle_ambulance_side.jpg"
+   }
+  },
+  {
+   "biome": "jungle",
+   "car": "bubble_car",
+   "views": {
+    "front34": "car_jungle_bubble_car_front34.jpg"
+   }
+  },
+  {
+   "biome": "jungle",
+   "car": "chopper",
+   "views": {
+    "front": "car_jungle_chopper_front.jpg",
+    "front34": "car_jungle_chopper_front34.jpg",
+    "rear34": "car_jungle_chopper_rear34.jpg",
+    "side": "car_jungle_chopper_side.jpg"
+   }
+  },
+  {
+   "biome": "jungle",
+   "car": "compact_car",
+   "views": {
+    "front": "car_jungle_compact_car_front.jpg",
+    "front34": "car_jungle_compact_car_front34.jpg",
+    "rear34": "car_jungle_compact_car_rear34.jpg",
+    "side": "car_jungle_compact_car_side.jpg"
+   }
+  },
+  {
+   "biome": "jungle",
+   "car": "compact_cherry",
+   "views": {
+    "front34": "car_jungle_compact_cherry_front34.jpg"
+   }
+  },
+  {
+   "biome": "jungle",
+   "car": "compact_lilac",
+   "views": {
+    "front34": "car_jungle_compact_lilac_front34.jpg"
+   }
+  },
+  {
+   "biome": "jungle",
+   "car": "dune_buggy",
+   "views": {
+    "front": "car_jungle_dune_buggy_front.jpg",
+    "front34": "car_jungle_dune_buggy_front34.jpg",
+    "rear34": "car_jungle_dune_buggy_rear34.jpg",
+    "side": "car_jungle_dune_buggy_side.jpg"
+   }
+  },
+  {
+   "biome": "jungle",
+   "car": "sheriff_car",
+   "views": {
+    "front": "car_jungle_sheriff_car_front.jpg",
+    "front34": "car_jungle_sheriff_car_front34.jpg",
+    "rear34": "car_jungle_sheriff_car_rear34.jpg",
+    "side": "car_jungle_sheriff_car_side.jpg"
+   }
+  },
+  {
+   "biome": "jungle",
+   "car": "station_wagon",
+   "views": {
+    "front": "car_jungle_station_wagon_front.jpg",
+    "front34": "car_jungle_station_wagon_front34.jpg",
+    "rear34": "car_jungle_station_wagon_rear34.jpg",
+    "side": "car_jungle_station_wagon_side.jpg"
+   }
+  },
+  {
+   "biome": "jungle",
+   "car": "tow_truck",
+   "views": {
+    "front": "car_jungle_tow_truck_front.jpg",
+    "front34": "car_jungle_tow_truck_front34.jpg",
+    "rear34": "car_jungle_tow_truck_rear34.jpg",
+    "side": "car_jungle_tow_truck_side.jpg"
+   }
+  },
+  {
+   "biome": "oilfield",
+   "car": "ambulance",
+   "views": {
+    "front": "car_oilfield_ambulance_front.jpg",
+    "front34": "car_oilfield_ambulance_front34.jpg",
+    "rear34": "car_oilfield_ambulance_rear34.jpg",
+    "side": "car_oilfield_ambulance_side.jpg"
+   }
+  },
+  {
+   "biome": "oilfield",
+   "car": "bubble_car",
+   "views": {
+    "front34": "car_oilfield_bubble_car_front34.jpg"
+   }
+  },
+  {
+   "biome": "oilfield",
+   "car": "chopper",
+   "views": {
+    "front": "car_oilfield_chopper_front.jpg",
+    "front34": "car_oilfield_chopper_front34.jpg",
+    "rear34": "car_oilfield_chopper_rear34.jpg",
+    "side": "car_oilfield_chopper_side.jpg"
+   }
+  },
+  {
+   "biome": "oilfield",
+   "car": "compact_car",
+   "views": {
+    "front": "car_oilfield_compact_car_front.jpg",
+    "front34": "car_oilfield_compact_car_front34.jpg",
+    "rear34": "car_oilfield_compact_car_rear34.jpg",
+    "side": "car_oilfield_compact_car_side.jpg"
+   }
+  },
+  {
+   "biome": "oilfield",
+   "car": "compact_cherry",
+   "views": {
+    "front34": "car_oilfield_compact_cherry_front34.jpg"
+   }
+  },
+  {
+   "biome": "oilfield",
+   "car": "compact_lilac",
+   "views": {
+    "front34": "car_oilfield_compact_lilac_front34.jpg"
+   }
+  },
+  {
+   "biome": "oilfield",
+   "car": "dune_buggy",
+   "views": {
+    "front": "car_oilfield_dune_buggy_front.jpg",
+    "front34": "car_oilfield_dune_buggy_front34.jpg",
+    "rear34": "car_oilfield_dune_buggy_rear34.jpg",
+    "side": "car_oilfield_dune_buggy_side.jpg"
+   }
+  },
+  {
+   "biome": "oilfield",
+   "car": "sheriff_car",
+   "views": {
+    "front": "car_oilfield_sheriff_car_front.jpg",
+    "front34": "car_oilfield_sheriff_car_front34.jpg",
+    "rear34": "car_oilfield_sheriff_car_rear34.jpg",
+    "side": "car_oilfield_sheriff_car_side.jpg"
+   }
+  },
+  {
+   "biome": "oilfield",
+   "car": "station_wagon",
+   "views": {
+    "front": "car_oilfield_station_wagon_front.jpg",
+    "front34": "car_oilfield_station_wagon_front34.jpg",
+    "rear34": "car_oilfield_station_wagon_rear34.jpg",
+    "side": "car_oilfield_station_wagon_side.jpg"
+   }
+  },
+  {
+   "biome": "oilfield",
+   "car": "tow_truck",
+   "views": {
+    "front": "car_oilfield_tow_truck_front.jpg",
+    "front34": "car_oilfield_tow_truck_front34.jpg",
+    "rear34": "car_oilfield_tow_truck_rear34.jpg",
+    "side": "car_oilfield_tow_truck_side.jpg"
+   }
+  },
+  {
+   "biome": "suburbs",
+   "car": "ambulance",
+   "views": {
+    "front": "car_suburbs_ambulance_front.jpg",
+    "front34": "car_suburbs_ambulance_front34.jpg",
+    "rear34": "car_suburbs_ambulance_rear34.jpg",
+    "side": "car_suburbs_ambulance_side.jpg"
+   }
+  },
+  {
+   "biome": "suburbs",
+   "car": "bubble_car",
+   "views": {
+    "front34": "car_suburbs_bubble_car_front34.jpg"
+   }
+  },
+  {
+   "biome": "suburbs",
+   "car": "chopper",
+   "views": {
+    "front": "car_suburbs_chopper_front.jpg",
+    "front34": "car_suburbs_chopper_front34.jpg",
+    "rear34": "car_suburbs_chopper_rear34.jpg",
+    "side": "car_suburbs_chopper_side.jpg"
+   }
+  },
+  {
+   "biome": "suburbs",
+   "car": "compact_car",
+   "views": {
+    "front": "car_suburbs_compact_car_front.jpg",
+    "front34": "car_suburbs_compact_car_front34.jpg",
+    "rear34": "car_suburbs_compact_car_rear34.jpg",
+    "side": "car_suburbs_compact_car_side.jpg"
+   }
+  },
+  {
+   "biome": "suburbs",
+   "car": "compact_cherry",
+   "views": {
+    "front34": "car_suburbs_compact_cherry_front34.jpg"
+   }
+  },
+  {
+   "biome": "suburbs",
+   "car": "compact_lilac",
+   "views": {
+    "front34": "car_suburbs_compact_lilac_front34.jpg"
+   }
+  },
+  {
+   "biome": "suburbs",
+   "car": "dune_buggy",
+   "views": {
+    "front": "car_suburbs_dune_buggy_front.jpg",
+    "front34": "car_suburbs_dune_buggy_front34.jpg",
+    "rear34": "car_suburbs_dune_buggy_rear34.jpg",
+    "side": "car_suburbs_dune_buggy_side.jpg"
+   }
+  },
+  {
+   "biome": "suburbs",
+   "car": "sheriff_car",
+   "views": {
+    "front": "car_suburbs_sheriff_car_front.jpg",
+    "front34": "car_suburbs_sheriff_car_front34.jpg",
+    "rear34": "car_suburbs_sheriff_car_rear34.jpg",
+    "side": "car_suburbs_sheriff_car_side.jpg"
+   }
+  },
+  {
+   "biome": "suburbs",
+   "car": "station_wagon",
+   "views": {
+    "front": "car_suburbs_station_wagon_front.jpg",
+    "front34": "car_suburbs_station_wagon_front34.jpg",
+    "rear34": "car_suburbs_station_wagon_rear34.jpg",
+    "side": "car_suburbs_station_wagon_side.jpg"
+   }
+  },
+  {
+   "biome": "suburbs",
+   "car": "tow_truck",
+   "views": {
+    "front": "car_suburbs_tow_truck_front.jpg",
+    "front34": "car_suburbs_tow_truck_front34.jpg",
+    "rear34": "car_suburbs_tow_truck_rear34.jpg",
+    "side": "car_suburbs_tow_truck_side.jpg"
+   }
+  }
+ ],
+ "clips": [
+  {
+   "fps": 15.0,
+   "frames": 57,
+   "key": "dillo"
+  },
+  {
+   "fps": 15.0,
+   "frames": 29,
+   "key": "roadrunner"
+  },
+  {
+   "fps": 15.0,
+   "frames": 26,
+   "key": "squirrel"
+  },
+  {
+   "fps": 15.0,
+   "frames": 23,
+   "key": "raccoon"
+  },
+  {
+   "fps": 15.0,
+   "frames": 39,
+   "key": "possum"
+  },
+  {
+   "fps": 15.0,
+   "frames": 22,
+   "key": "skunk"
+  },
+  {
+   "fps": 15.0,
+   "frames": 21,
+   "key": "cousin_tex"
+  },
+  {
+   "fps": 15.0,
+   "frames": 55,
+   "key": "cousin_boogie"
+  },
+  {
+   "fps": 15.0,
+   "frames": 36,
+   "key": "cousin_byte"
+  },
+  {
+   "fps": 15.0,
+   "frames": 23,
+   "key": "rooster"
+  },
+  {
+   "fps": 15.0,
+   "frames": 20,
+   "key": "alligator"
+  },
+  {
+   "fps": 15.0,
+   "frames": 29,
+   "key": "deer"
+  }
+ ],
+ "maps": [
+  {
+   "biome": "Bayou",
+   "file": "map_bayou_boss.jpg",
+   "key": "bayou_boss",
+   "name": "River Landing",
+   "objects": [
+    [
+     "bayou boardwalk 26x",
+     3
+    ],
+    [
+     "bayou bollard",
+     4
+    ],
+    [
+     "bayou cotton bale",
+     6
+    ],
+    [
+     "bayou crate",
+     4
+    ],
+    [
+     "bayou cypress top",
+     3
+    ],
+    [
+     "bayou cypress trunk",
+     3
+    ],
+    [
+     "bayou dock piling",
+     6
+    ],
+    [
+     "bayou lamp",
+     2
+    ],
+    [
+     "bayou lamp post",
+     2
+    ],
+    [
+     "bayou warehouse",
+     1
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Bayou",
+   "file": "map_bayou_boss_airboat.jpg",
+   "key": "bayou_boss_airboat",
+   "name": "Airboat Tours",
+   "objects": [
+    [
+     "bayou barrel",
+     2
+    ],
+    [
+     "bayou boardwalk 140x",
+     1
+    ],
+    [
+     "bayou boardwalk 24x",
+     1
+    ],
+    [
+     "bayou crate",
+     3
+    ],
+    [
+     "bayou cypress top",
+     6
+    ],
+    [
+     "bayou cypress trunk",
+     6
+    ],
+    [
+     "bayou dock piling",
+     2
+    ],
+    [
+     "bayou fuel tank",
+     1
+    ],
+    [
+     "bayou gator sign",
+     1
+    ],
+    [
+     "bayou knee",
+     3
+    ],
+    [
+     "bayou lily pad",
+     7
+    ],
+    [
+     "bayou parked airboat",
+     2
+    ],
+    [
+     "bayou shack",
+     1
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Bayou",
+   "file": "map_bayou_boss_crawdad.jpg",
+   "key": "bayou_boss_crawdad",
+   "name": "Crawfish Ponds",
+   "objects": [
+    [
+     "bayou barrel",
+     3
+    ],
+    [
+     "bayou boil pot",
+     1
+    ],
+    [
+     "bayou burner",
+     1
+    ],
+    [
+     "bayou crawfish traps",
+     12
+    ],
+    [
+     "bayou cypress top",
+     6
+    ],
+    [
+     "bayou cypress trunk",
+     6
+    ],
+    [
+     "bayou old truck",
+     1
+    ],
+    [
+     "bayou picnic table",
+     3
+    ],
+    [
+     "bayou shack",
+     1
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Bayou",
+   "file": "map_bayou_crawfish_dock.jpg",
+   "key": "bayou_crawfish_dock",
+   "name": "Crawfish Dock",
+   "objects": [
+    [
+     "bayou barrel",
+     4
+    ],
+    [
+     "bayou boardwalk 20x",
+     1
+    ],
+    [
+     "bayou boardwalk 24x",
+     2
+    ],
+    [
+     "bayou boardwalk 520x",
+     1
+    ],
+    [
+     "bayou boil pot",
+     1
+    ],
+    [
+     "bayou burner",
+     1
+    ],
+    [
+     "bayou crawfish traps",
+     5
+    ],
+    [
+     "bayou cypress top",
+     5
+    ],
+    [
+     "bayou cypress trunk",
+     5
+    ],
+    [
+     "bayou knee",
+     3
+    ],
+    [
+     "bayou lily pad",
+     6
+    ],
+    [
+     "bayou picnic table",
+     4
+    ],
+    [
+     "bayou shack",
+     2
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Bayou",
+   "file": "map_bayou_cypress_swamp.jpg",
+   "key": "bayou_cypress_swamp",
+   "name": "Cypress Swamp",
+   "objects": [
+    [
+     "bayou cypress top",
+     10
+    ],
+    [
+     "bayou cypress trunk",
+     10
+    ],
+    [
+     "bayou fallen log",
+     1
+    ],
+    [
+     "bayou knee",
+     8
+    ],
+    [
+     "bayou lily pad",
+     10
+    ],
+    [
+     "bayou rowboat",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Bayou",
+   "file": "map_bayou_gator_farm.jpg",
+   "key": "bayou_gator_farm",
+   "name": "Gator Farm",
+   "objects": [
+    [
+     "bayou airboat fan",
+     2
+    ],
+    [
+     "bayou boardwalk 140x",
+     1
+    ],
+    [
+     "bayou boardwalk 22x",
+     1
+    ],
+    [
+     "bayou boardwalk 30x",
+     1
+    ],
+    [
+     "bayou cypress top",
+     4
+    ],
+    [
+     "bayou cypress trunk",
+     4
+    ],
+    [
+     "bayou fuel tank",
+     1
+    ],
+    [
+     "bayou gator fence",
+     36
+    ],
+    [
+     "bayou gator sign",
+     1
+    ],
+    [
+     "bayou hay bale",
+     4
+    ],
+    [
+     "bayou lily pad",
+     2
+    ],
+    [
+     "bayou parked airboat",
+     2
+    ],
+    [
+     "bayou shack",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Bayou",
+   "file": "map_bayou_moonshine_camp.jpg",
+   "key": "bayou_moonshine_camp",
+   "name": "Moonshine Camp",
+   "objects": [
+    [
+     "bayou barrel",
+     9
+    ],
+    [
+     "bayou boardwalk 24x",
+     1
+    ],
+    [
+     "bayou campfire",
+     1
+    ],
+    [
+     "bayou cypress top",
+     8
+    ],
+    [
+     "bayou cypress trunk",
+     8
+    ],
+    [
+     "bayou jug",
+     3
+    ],
+    [
+     "bayou lean to",
+     1
+    ],
+    [
+     "bayou lily pad",
+     1
+    ],
+    [
+     "bayou old truck",
+     1
+    ],
+    [
+     "bayou shack",
+     1
+    ],
+    [
+     "bayou still",
+     1
+    ],
+    [
+     "bayou still coil",
+     1
+    ],
+    [
+     "bayou stump",
+     2
+    ],
+    [
+     "bayou wood pile",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Bonus areas",
+   "file": "map_bonus_junkyard.jpg",
+   "key": "bonus_junkyard",
+   "name": "Junkyard Smash",
+   "objects": [
+    [
+     "bonus crane arm",
+     1
+    ],
+    [
+     "bonus crane mast",
+     1
+    ],
+    [
+     "bonus crusher",
+     1
+    ],
+    [
+     "bonus junk pile",
+     7
+    ],
+    [
+     "bonus tire stack",
+     2
+    ],
+    [
+     "oil drum",
+     6
+    ],
+    [
+     "scrap pile",
+     5
+    ],
+    [
+     "tire stack",
+     6
+    ],
+    [
+     "tire stack tall",
+     4
+    ]
+   ],
+   "px": [
+    2320,
+    1595
+   ],
+   "size_m": [
+    58.0,
+    42.0
+   ]
+  },
+  {
+   "biome": "Bonus areas",
+   "file": "map_bonus_lucky_wheel.jpg",
+   "key": "bonus_lucky_wheel",
+   "name": "Lucky Wheel",
+   "objects": [
+    [
+     "bonus bunting",
+     9
+    ],
+    [
+     "bonus carnival barrel",
+     11
+    ],
+    [
+     "bonus striped post",
+     4
+    ],
+    [
+     "bonus tent",
+     4
+    ],
+    [
+     "bonus tent roof",
+     4
+    ],
+    [
+     "bonus wheel base",
+     1
+    ],
+    [
+     "highway clown barrel",
+     4
+    ]
+   ],
+   "px": [
+    1840,
+    1350
+   ],
+   "size_m": [
+    46.0,
+    34.0
+   ]
+  },
+  {
+   "biome": "Bonus areas",
+   "file": "map_bonus_rest_stop.jpg",
+   "key": "bonus_rest_stop",
+   "name": "Rest Stop",
+   "objects": [
+    [
+     "bonus picnic table",
+     4
+    ],
+    [
+     "bonus rest sign",
+     1
+    ],
+    [
+     "bonus restroom roof",
+     1
+    ],
+    [
+     "bonus restrooms",
+     1
+    ],
+    [
+     "bonus sign post",
+     1
+    ],
+    [
+     "bonus snack stand",
+     1
+    ],
+    [
+     "bonus vending",
+     2
+    ],
+    [
+     "jungle bush",
+     6
+    ],
+    [
+     "suburbs bench",
+     6
+    ],
+    [
+     "suburbs dog house",
+     1
+    ],
+    [
+     "suburbs mall lamp",
+     3
+    ],
+    [
+     "suburbs mall lamp post",
+     3
+    ],
+    [
+     "suburbs pond rock",
+     3
+    ],
+    [
+     "suburbs trash can",
+     2
+    ],
+    [
+     "suburbs tree top",
+     9
+    ],
+    [
+     "suburbs tree trunk",
+     9
+    ]
+   ],
+   "px": [
+    2000,
+    1350
+   ],
+   "size_m": [
+    50.0,
+    34.0
+   ]
+  },
+  {
+   "biome": "Bonus areas",
+   "file": "map_bonus_road_trip.jpg",
+   "key": "bonus_road_trip",
+   "name": "Road-Trip Roll",
+   "objects": [
+    [
+     "bonus billboard",
+     9
+    ],
+    [
+     "bonus billboard post",
+     9
+    ],
+    [
+     "bonus finish flag",
+     1
+    ],
+    [
+     "cyber sign pole",
+     13
+    ],
+    [
+     "rock pile",
+     6
+    ],
+    [
+     "rock pillar",
+     5
+    ],
+    [
+     "suburbs pond rock",
+     22
+    ],
+    [
+     "suburbs tree top",
+     4
+    ],
+    [
+     "suburbs tree trunk",
+     4
+    ]
+   ],
+   "px": [
+    6400,
+    702
+   ],
+   "size_m": [
+    196.0,
+    18.0
+   ]
+  },
+  {
+   "biome": "Cyberpunk",
+   "file": "map_cyber_boss.jpg",
+   "key": "cyber_boss",
+   "name": "Megatower Rooftop",
+   "objects": [
+    [
+     "cyber ac unit",
+     6
+    ],
+    [
+     "cyber antenna",
+     1
+    ],
+    [
+     "cyber billboard legs",
+     1
+    ],
+    [
+     "cyber neon sign",
+     2
+    ],
+    [
+     "cyber rooftop billboard",
+     1
+    ],
+    [
+     "cyber vent",
+     4
+    ],
+    [
+     "cyber water tank",
+     1
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Cyberpunk",
+   "file": "map_cyber_boss_mech_truck.jpg",
+   "key": "cyber_boss_mech_truck",
+   "name": "Drone Hub",
+   "objects": [
+    [
+     "cyber drone",
+     4
+    ],
+    [
+     "cyber neon sign",
+     4
+    ],
+    [
+     "cyber package",
+     12
+    ],
+    [
+     "cyber vending",
+     2
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Cyberpunk",
+   "file": "map_cyber_boss_robo_taxi.jpg",
+   "key": "cyber_boss_robo_taxi",
+   "name": "Charging Garage",
+   "objects": [
+    [
+     "cyber charge pad",
+     4
+    ],
+    [
+     "cyber charger",
+     10
+    ],
+    [
+     "cyber holo sign",
+     1
+    ],
+    [
+     "cyber neon sign",
+     4
+    ],
+    [
+     "cyber road sign",
+     1
+    ],
+    [
+     "cyber trash bin",
+     2
+    ],
+    [
+     "robo taxi",
+     10
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Cyberpunk",
+   "file": "map_cyber_neon_market.jpg",
+   "key": "cyber_neon_market",
+   "name": "Neon Market",
+   "objects": [
+    [
+     "cyber arcade",
+     1
+    ],
+    [
+     "cyber capsule hotel",
+     1
+    ],
+    [
+     "cyber gadget shop",
+     1
+    ],
+    [
+     "cyber holo sign",
+     4
+    ],
+    [
+     "cyber laser post",
+     14
+    ],
+    [
+     "cyber neon sign",
+     4
+    ],
+    [
+     "cyber noodle bar",
+     1
+    ],
+    [
+     "cyber stall",
+     8
+    ],
+    [
+     "cyber trash bin",
+     2
+    ],
+    [
+     "cyber vending",
+     4
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Cyberpunk",
+   "file": "map_cyber_sky_highway.jpg",
+   "key": "cyber_sky_highway",
+   "name": "Sky-Highway",
+   "objects": [
+    [
+     "cyber barrier",
+     3
+    ],
+    [
+     "cyber laser post",
+     10
+    ],
+    [
+     "cyber pylon",
+     6
+    ],
+    [
+     "cyber road sign",
+     2
+    ],
+    [
+     "cyber sign pole",
+     2
+    ]
+   ],
+   "px": [
+    2800,
+    1718
+   ],
+   "size_m": [
+    70.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Cyberpunk",
+   "file": "map_cyber_taxi_depot.jpg",
+   "key": "cyber_taxi_depot",
+   "name": "Robo-Taxi Depot",
+   "objects": [
+    [
+     "cyber barrier",
+     2
+    ],
+    [
+     "cyber charge pad",
+     6
+    ],
+    [
+     "cyber charger",
+     6
+    ],
+    [
+     "cyber neon sign",
+     4
+    ],
+    [
+     "cyber taxi depot",
+     1
+    ],
+    [
+     "robo taxi",
+     8
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Desert",
+   "file": "map_desert_boss.jpg",
+   "key": "desert_boss",
+   "name": "Coyote's Scrapyard",
+   "objects": [
+    [
+     "car stack",
+     2
+    ],
+    [
+     "car stack low",
+     1
+    ],
+    [
+     "dynamite crate",
+     4
+    ],
+    [
+     "oil drum",
+     2
+    ],
+    [
+     "scrap pile",
+     3
+    ],
+    [
+     "tire stack",
+     2
+    ],
+    [
+     "tire stack tall",
+     2
+    ]
+   ],
+   "px": [
+    2160,
+    1963
+   ],
+   "size_m": [
+    54.0,
+    54.0
+   ]
+  },
+  {
+   "biome": "Desert",
+   "file": "map_desert_boss_mining.jpg",
+   "key": "desert_boss_mining",
+   "name": "Gold Rush Quarry",
+   "objects": [
+    [
+     "boulder a",
+     3
+    ],
+    [
+     "boulder b",
+     3
+    ],
+    [
+     "dynamite crate",
+     4
+    ],
+    [
+     "mine entrance",
+     1
+    ],
+    [
+     "ore cart",
+     3
+    ],
+    [
+     "quarry wall",
+     4
+    ],
+    [
+     "rail bumper",
+     1
+    ],
+    [
+     "rail track",
+     21
+    ],
+    [
+     "rock pile",
+     3
+    ],
+    [
+     "timber pile",
+     2
+    ],
+    [
+     "water tower",
+     1
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Desert",
+   "file": "map_desert_boss_scorpion.jpg",
+   "key": "desert_boss_scorpion",
+   "name": "Impound Lot",
+   "objects": [
+    [
+     "barrel",
+     2
+    ],
+    [
+     "car stack",
+     2
+    ],
+    [
+     "car stack low",
+     7
+    ],
+    [
+     "oil drum",
+     3
+    ],
+    [
+     "scrap pile",
+     3
+    ],
+    [
+     "sheriff office",
+     1
+    ],
+    [
+     "tire stack",
+     5
+    ],
+    [
+     "tire stack tall",
+     2
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Desert",
+   "file": "map_desert_ghost_town.jpg",
+   "key": "desert_ghost_town",
+   "name": "Ghost Town",
+   "objects": [
+    [
+     "bank",
+     1
+    ],
+    [
+     "barrel",
+     2
+    ],
+    [
+     "hitching post",
+     3
+    ],
+    [
+     "livery barn",
+     1
+    ],
+    [
+     "saloon",
+     1
+    ],
+    [
+     "sheriff office",
+     1
+    ],
+    [
+     "trough",
+     1
+    ],
+    [
+     "wagon",
+     1
+    ],
+    [
+     "water tower",
+     1
+    ]
+   ],
+   "px": [
+    2320,
+    1595
+   ],
+   "size_m": [
+    58.0,
+    42.0
+   ]
+  },
+  {
+   "biome": "Desert",
+   "file": "map_desert_lakebed.jpg",
+   "key": "desert_lakebed",
+   "name": "Dry Lakebed",
+   "objects": [
+    [
+     "boulder a",
+     1
+    ],
+    [
+     "boulder b",
+     1
+    ],
+    [
+     "rock pillar",
+     4
+    ]
+   ],
+   "px": [
+    2000,
+    1841
+   ],
+   "size_m": [
+    50.0,
+    50.0
+   ]
+  },
+  {
+   "biome": "Desert",
+   "file": "map_desert_mine.jpg",
+   "key": "desert_mine",
+   "name": "Abandoned Mine",
+   "objects": [
+    [
+     "dynamite crate",
+     5
+    ],
+    [
+     "mine entrance",
+     1
+    ],
+    [
+     "quarry wall",
+     1
+    ],
+    [
+     "rail bumper",
+     1
+    ],
+    [
+     "rail track",
+     22
+    ],
+    [
+     "rock pile",
+     3
+    ],
+    [
+     "timber pile",
+     1
+    ]
+   ],
+   "px": [
+    2000,
+    1841
+   ],
+   "size_m": [
+    50.0,
+    50.0
+   ]
+  },
+  {
+   "biome": "Disco",
+   "file": "map_disco_boogie_street.jpg",
+   "key": "disco_boogie_street",
+   "name": "Boogie Boulevard",
+   "objects": [
+    [
+     "disco bench",
+     1
+    ],
+    [
+     "disco diner",
+     1
+    ],
+    [
+     "disco jukebox",
+     1
+    ],
+    [
+     "disco neon lamp",
+     6
+    ],
+    [
+     "disco phone booth",
+     1
+    ],
+    [
+     "disco potted palm",
+     2
+    ],
+    [
+     "disco record store",
+     1
+    ],
+    [
+     "disco skate shop",
+     1
+    ],
+    [
+     "disco speaker stack",
+     5
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Disco",
+   "file": "map_disco_boss.jpg",
+   "key": "disco_boss",
+   "name": "Disco Palace",
+   "objects": [
+    [
+     "disco booth",
+     4
+    ],
+    [
+     "disco dj booth",
+     1
+    ],
+    [
+     "disco mirror ball",
+     3
+    ],
+    [
+     "disco speaker stack",
+     8
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Disco",
+   "file": "map_disco_boss_disco_ball.jpg",
+   "key": "disco_boss_disco_ball",
+   "name": "Mirror Ballroom",
+   "objects": [
+    [
+     "disco bar",
+     1
+    ],
+    [
+     "disco booth",
+     4
+    ],
+    [
+     "disco cocktail table",
+     4
+    ],
+    [
+     "disco mirror ball",
+     5
+    ],
+    [
+     "disco potted palm",
+     4
+    ],
+    [
+     "disco speaker stack",
+     2
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Disco",
+   "file": "map_disco_boss_lowrider.jpg",
+   "key": "disco_boss_lowrider",
+   "name": "Cruise Night",
+   "objects": [
+    [
+     "disco cocktail table",
+     2
+    ],
+    [
+     "disco diner",
+     1
+    ],
+    [
+     "disco jukebox",
+     1
+    ],
+    [
+     "disco neon lamp",
+     4
+    ],
+    [
+     "disco phone booth",
+     1
+    ],
+    [
+     "disco potted palm",
+     3
+    ],
+    [
+     "disco record store",
+     1
+    ],
+    [
+     "disco speaker stack",
+     2
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Disco",
+   "file": "map_disco_club_lot.jpg",
+   "key": "disco_club_lot",
+   "name": "Club Parking Lot",
+   "objects": [
+    [
+     "disco club front",
+     1
+    ],
+    [
+     "disco neon lamp",
+     5
+    ],
+    [
+     "disco potted palm",
+     2
+    ],
+    [
+     "disco valet stand",
+     1
+    ],
+    [
+     "disco velvet rope",
+     3
+    ],
+    [
+     "stretch limo",
+     4
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Disco",
+   "file": "map_disco_dance_floor.jpg",
+   "key": "disco_dance_floor",
+   "name": "Dance Floor",
+   "objects": [
+    [
+     "disco bar",
+     1
+    ],
+    [
+     "disco booth",
+     3
+    ],
+    [
+     "disco cocktail table",
+     2
+    ],
+    [
+     "disco dj booth",
+     1
+    ],
+    [
+     "disco mirror ball",
+     3
+    ],
+    [
+     "disco potted palm",
+     4
+    ],
+    [
+     "disco speaker stack",
+     2
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Disco",
+   "file": "map_disco_roller_rink.jpg",
+   "key": "disco_roller_rink",
+   "name": "Roller Rink",
+   "objects": [
+    [
+     "disco arcade",
+     4
+    ],
+    [
+     "disco bench",
+     4
+    ],
+    [
+     "disco mirror ball",
+     3
+    ],
+    [
+     "disco skate rental",
+     1
+    ],
+    [
+     "disco snack bar",
+     1
+    ],
+    [
+     "highway cone",
+     4
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "The Scrapyard",
+   "file": "map_final_scrapyard.jpg",
+   "key": "final_scrapyard",
+   "name": "The Scrapyard",
+   "objects": [
+    [
+     "bonus crane arm",
+     1
+    ],
+    [
+     "bonus crane mast",
+     1
+    ],
+    [
+     "bonus junk pile",
+     10
+    ],
+    [
+     "bounce lowrider",
+     1
+    ],
+    [
+     "car stack",
+     4
+    ],
+    [
+     "car stack low",
+     2
+    ],
+    [
+     "compact car",
+     1
+    ],
+    [
+     "leaky tanker",
+     1
+    ],
+    [
+     "minivan",
+     1
+    ],
+    [
+     "oil drum",
+     5
+    ],
+    [
+     "police suv",
+     1
+    ],
+    [
+     "prospector jalopy",
+     1
+    ],
+    [
+     "robo taxi",
+     1
+    ],
+    [
+     "scrap pile",
+     3
+    ],
+    [
+     "snowmobile",
+     1
+    ],
+    [
+     "swamp buggy",
+     1
+    ],
+    [
+     "tire stack",
+     6
+    ],
+    [
+     "tire stack tall",
+     4
+    ],
+    [
+     "tour jeep",
+     1
+    ]
+   ],
+   "px": [
+    2800,
+    1963
+   ],
+   "size_m": [
+    70.0,
+    54.0
+   ]
+  },
+  {
+   "biome": "Texas Highway",
+   "file": "map_highway_boss.jpg",
+   "key": "highway_boss",
+   "name": "Speed Trap",
+   "objects": [
+    [
+     "highway barrier",
+     3
+    ],
+    [
+     "highway barrier 5z",
+     2
+    ],
+    [
+     "highway billboard board",
+     1
+    ],
+    [
+     "highway billboard post",
+     2
+    ],
+    [
+     "highway cone cluster",
+     1
+    ],
+    [
+     "highway pillar",
+     2
+    ],
+    [
+     "highway radar trailer",
+     1
+    ],
+    [
+     "highway speed sign",
+     1
+    ],
+    [
+     "police suv",
+     3
+    ]
+   ],
+   "px": [
+    2400,
+    1841
+   ],
+   "size_m": [
+    60.0,
+    50.0
+   ]
+  },
+  {
+   "biome": "Texas Highway",
+   "file": "map_highway_boss_big_rig.jpg",
+   "key": "highway_boss_big_rig",
+   "name": "Weigh Station",
+   "objects": [
+    [
+     "big rig",
+     2
+    ],
+    [
+     "highway announcer booth",
+     1
+    ],
+    [
+     "highway barrier",
+     4
+    ],
+    [
+     "highway billboard board",
+     1
+    ],
+    [
+     "highway billboard post",
+     2
+    ],
+    [
+     "highway cone",
+     4
+    ],
+    [
+     "highway cone cluster",
+     3
+    ],
+    [
+     "highway dumpster",
+     1
+    ],
+    [
+     "highway fuel cans",
+     1
+    ],
+    [
+     "highway porta potty",
+     2
+    ],
+    [
+     "highway radar trailer",
+     1
+    ],
+    [
+     "highway speed sign",
+     1
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Texas Highway",
+   "file": "map_highway_boss_cattle.jpg",
+   "key": "highway_boss_cattle",
+   "name": "Stockyard",
+   "objects": [
+    [
+     "highway announcer booth",
+     1
+    ],
+    [
+     "highway chute",
+     1
+    ],
+    [
+     "highway fence",
+     10
+    ],
+    [
+     "highway hay high",
+     4
+    ],
+    [
+     "highway hay low",
+     3
+    ],
+    [
+     "highway pen cow",
+     4
+    ],
+    [
+     "highway pen hay",
+     4
+    ],
+    [
+     "highway water trough",
+     3
+    ],
+    [
+     "livery barn",
+     1
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Texas Highway",
+   "file": "map_highway_construction_zone.jpg",
+   "key": "highway_construction_zone",
+   "name": "Construction Zone",
+   "objects": [
+    [
+     "highway barrel",
+     2
+    ],
+    [
+     "highway bulldozer",
+     1
+    ],
+    [
+     "highway cone",
+     36
+    ],
+    [
+     "highway dirt mound",
+     4
+    ],
+    [
+     "highway excavator",
+     1
+    ],
+    [
+     "highway fuel cans",
+     1
+    ],
+    [
+     "highway gas cylinders",
+     1
+    ],
+    [
+     "highway pipe stack",
+     1
+    ],
+    [
+     "highway planks",
+     3
+    ],
+    [
+     "highway porta potty",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Texas Highway",
+   "file": "map_highway_interchange.jpg",
+   "key": "highway_interchange",
+   "name": "Interchange",
+   "objects": [
+    [
+     "barrier",
+     8
+    ],
+    [
+     "connectionpillar",
+     3
+    ],
+    [
+     "edgeline",
+     6
+    ],
+    [
+     "gorestripe",
+     124
+    ],
+    [
+     "lanedash",
+     244
+    ],
+    [
+     "nosefill",
+     8
+    ],
+    [
+     "outerwall",
+     10
+    ],
+    [
+     "pillar",
+     120
+    ],
+    [
+     "ramp",
+     8
+    ],
+    [
+     "ramplane",
+     2
+    ],
+    [
+     "ramplanedash",
+     22
+    ],
+    [
+     "ramppillar",
+     40
+    ],
+    [
+     "road",
+     2
+    ],
+    [
+     "shoulderline",
+     4
+    ],
+    [
+     "underdash",
+     178
+    ],
+    [
+     "underroad",
+     2
+    ]
+   ],
+   "px": [
+    6400,
+    3232
+   ],
+   "size_m": [
+    170.0,
+    102.0
+   ]
+  },
+  {
+   "biome": "Texas Highway",
+   "file": "map_highway_rodeo_fairgrounds.jpg",
+   "key": "highway_rodeo_fairgrounds",
+   "name": "Rodeo Fairgrounds",
+   "objects": [
+    [
+     "highway announcer booth",
+     1
+    ],
+    [
+     "highway bleacher row",
+     3
+    ],
+    [
+     "highway chute",
+     6
+    ],
+    [
+     "highway chute gate",
+     6
+    ],
+    [
+     "highway clown barrel",
+     1
+    ],
+    [
+     "highway fence",
+     48
+    ],
+    [
+     "highway fireworks",
+     2
+    ],
+    [
+     "highway hay high",
+     4
+    ],
+    [
+     "highway hay low",
+     4
+    ],
+    [
+     "highway pen cow",
+     2
+    ],
+    [
+     "highway pen hay",
+     2
+    ],
+    [
+     "highway race barrel",
+     3
+    ],
+    [
+     "highway water trough",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Texas Highway",
+   "file": "map_highway_truck_stop.jpg",
+   "key": "highway_truck_stop",
+   "name": "Truck Stop",
+   "objects": [
+    [
+     "big rig",
+     6
+    ],
+    [
+     "highway dumpster",
+     1
+    ],
+    [
+     "highway propane cage",
+     1
+    ],
+    [
+     "oil drum",
+     2
+    ],
+    [
+     "oil tanker",
+     1
+    ],
+    [
+     "tire stack",
+     3
+    ],
+    [
+     "truck stop canopy post",
+     4
+    ],
+    [
+     "truck stop diner",
+     1
+    ],
+    [
+     "truck stop diner neon",
+     1
+    ],
+    [
+     "truck stop fuel canopy",
+     1
+    ],
+    [
+     "truck stop fuel pump",
+     6
+    ],
+    [
+     "truck stop pole sign",
+     1
+    ],
+    [
+     "truck stop pole sign board",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Ice",
+   "file": "map_ice_boss.jpg",
+   "key": "ice_boss",
+   "name": "Ice Palace",
+   "objects": [
+    [
+     "ice ice sculpture",
+     7
+    ],
+    [
+     "ice lamp post",
+     4
+    ],
+    [
+     "ice snowbank",
+     4
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Ice",
+   "file": "map_ice_boss_snowcat.jpg",
+   "key": "ice_boss_snowcat",
+   "name": "Terrain Park",
+   "objects": [
+    [
+     "ice hut",
+     1
+    ],
+    [
+     "ice lift station",
+     1
+    ],
+    [
+     "ice lift tower",
+     2
+    ],
+    [
+     "ice pine",
+     6
+    ],
+    [
+     "ice ski rack",
+     1
+    ],
+    [
+     "ice snow cannon",
+     4
+    ],
+    [
+     "ice snowman",
+     1
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Ice",
+   "file": "map_ice_boss_snowplow.jpg",
+   "key": "ice_boss_snowplow",
+   "name": "Salt Yard",
+   "objects": [
+    [
+     "highway cone",
+     3
+    ],
+    [
+     "ice boulder",
+     2
+    ],
+    [
+     "ice lamp post",
+     4
+    ],
+    [
+     "ice pine",
+     6
+    ],
+    [
+     "ice sign",
+     1
+    ],
+    [
+     "ice snowbank",
+     7
+    ],
+    [
+     "ice snowman",
+     1
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Ice",
+   "file": "map_ice_frozen_lake.jpg",
+   "key": "ice_frozen_lake",
+   "name": "Frozen Lake",
+   "objects": [
+    [
+     "ice boulder",
+     2
+    ],
+    [
+     "ice bucket",
+     1
+    ],
+    [
+     "ice cabin",
+     1
+    ],
+    [
+     "ice dock",
+     1
+    ],
+    [
+     "ice firewood",
+     1
+    ],
+    [
+     "ice fishing shack",
+     3
+    ],
+    [
+     "ice pine",
+     9
+    ],
+    [
+     "ice snowman",
+     2
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Ice",
+   "file": "map_ice_hockey_rink.jpg",
+   "key": "ice_hockey_rink",
+   "name": "Hockey Rink",
+   "objects": [
+    [
+     "highway cone",
+     4
+    ],
+    [
+     "ice bench",
+     2
+    ],
+    [
+     "ice hockey goal",
+     2
+    ],
+    [
+     "ice penalty box",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Ice",
+   "file": "map_ice_mountain_pass.jpg",
+   "key": "ice_mountain_pass",
+   "name": "Mountain Pass",
+   "objects": [
+    [
+     "ice boulder",
+     3
+    ],
+    [
+     "ice firewood",
+     1
+    ],
+    [
+     "ice lamp post",
+     2
+    ],
+    [
+     "ice pine",
+     10
+    ],
+    [
+     "ice sign",
+     1
+    ],
+    [
+     "ice ski lodge",
+     1
+    ],
+    [
+     "ice ski rack",
+     1
+    ],
+    [
+     "ice snowbank",
+     6
+    ],
+    [
+     "ice snowman",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Ice",
+   "file": "map_ice_ski_lift.jpg",
+   "key": "ice_ski_lift",
+   "name": "Ski Lift",
+   "objects": [
+    [
+     "ice boulder",
+     1
+    ],
+    [
+     "ice gondola",
+     3
+    ],
+    [
+     "ice hut",
+     1
+    ],
+    [
+     "ice lift station",
+     1
+    ],
+    [
+     "ice lift tower",
+     4
+    ],
+    [
+     "ice pine",
+     7
+    ],
+    [
+     "ice ski rack",
+     2
+    ],
+    [
+     "ice snow cannon",
+     4
+    ],
+    [
+     "ice snowman",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Jungle",
+   "file": "map_jungle_boss.jpg",
+   "key": "jungle_boss",
+   "name": "Hunting Grounds",
+   "objects": [
+    [
+     "jungle big tree",
+     7
+    ],
+    [
+     "jungle hunter tent",
+     1
+    ],
+    [
+     "jungle mossy rock",
+     4
+    ],
+    [
+     "jungle tall grass",
+     5
+    ],
+    [
+     "jungle termite mound",
+     3
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Jungle",
+   "file": "map_jungle_boss_tour_bus.jpg",
+   "key": "jungle_boss_tour_bus",
+   "name": "Scenic Overlook",
+   "objects": [
+    [
+     "jungle bush",
+     5
+    ],
+    [
+     "jungle cliff",
+     1
+    ],
+    [
+     "jungle fern",
+     3
+    ],
+    [
+     "jungle lookout",
+     1
+    ],
+    [
+     "jungle souvenir hut",
+     3
+    ],
+    [
+     "jungle tall grass",
+     1
+    ],
+    [
+     "jungle tour bus parked",
+     1
+    ],
+    [
+     "jungle tree",
+     6
+    ],
+    [
+     "jungle waterfall",
+     1
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Jungle",
+   "file": "map_jungle_boss_vine_truck.jpg",
+   "key": "jungle_boss_vine_truck",
+   "name": "Lost Highway",
+   "objects": [
+    [
+     "jungle big tree",
+     4
+    ],
+    [
+     "jungle bush",
+     3
+    ],
+    [
+     "jungle fern",
+     4
+    ],
+    [
+     "jungle mossy rock",
+     2
+    ],
+    [
+     "jungle rubble",
+     2
+    ],
+    [
+     "jungle tree",
+     6
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Jungle",
+   "file": "map_jungle_logging_camp.jpg",
+   "key": "jungle_logging_camp",
+   "name": "Logging Camp",
+   "objects": [
+    [
+     "jungle axe stump",
+     1
+    ],
+    [
+     "jungle bush",
+     3
+    ],
+    [
+     "jungle log pile",
+     1
+    ],
+    [
+     "jungle logging tree",
+     6
+    ],
+    [
+     "jungle lumber",
+     2
+    ],
+    [
+     "jungle sawmill",
+     1
+    ],
+    [
+     "jungle shed",
+     1
+    ],
+    [
+     "jungle stump",
+     6
+    ],
+    [
+     "jungle tree",
+     5
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Jungle",
+   "file": "map_jungle_river.jpg",
+   "key": "jungle_river",
+   "name": "Waterfall River",
+   "objects": [
+    [
+     "jungle canoe",
+     1
+    ],
+    [
+     "jungle cliff",
+     1
+    ],
+    [
+     "jungle fern",
+     3
+    ],
+    [
+     "jungle mossy rock",
+     6
+    ],
+    [
+     "jungle rope bridge",
+     1
+    ],
+    [
+     "jungle stepping stone",
+     3
+    ],
+    [
+     "jungle stilt hut",
+     1
+    ],
+    [
+     "jungle tree",
+     8
+    ],
+    [
+     "jungle waterfall",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Jungle",
+   "file": "map_jungle_safari_lodge.jpg",
+   "key": "jungle_safari_lodge",
+   "name": "Safari Lodge",
+   "objects": [
+    [
+     "jungle acacia",
+     3
+    ],
+    [
+     "jungle lodge",
+     1
+    ],
+    [
+     "jungle lookout",
+     1
+    ],
+    [
+     "jungle rhino gate",
+     2
+    ],
+    [
+     "jungle souvenir hut",
+     3
+    ],
+    [
+     "jungle tall grass",
+     4
+    ],
+    [
+     "jungle termite mound",
+     3
+    ],
+    [
+     "jungle tour bus parked",
+     3
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Jungle",
+   "file": "map_jungle_temple.jpg",
+   "key": "jungle_temple",
+   "name": "Ruined Temple",
+   "objects": [
+    [
+     "jungle altar",
+     1
+    ],
+    [
+     "jungle broken pillar",
+     2
+    ],
+    [
+     "jungle dart statue",
+     6
+    ],
+    [
+     "jungle fern",
+     4
+    ],
+    [
+     "jungle pillar",
+     8
+    ],
+    [
+     "jungle rubble",
+     2
+    ],
+    [
+     "jungle steps",
+     2
+    ],
+    [
+     "jungle temple",
+     1
+    ],
+    [
+     "jungle tree",
+     6
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Oil Field",
+   "file": "map_oilfield_boss.jpg",
+   "key": "oilfield_boss",
+   "name": "Tank Farm",
+   "objects": [
+    [
+     "oilfield bollard",
+     5
+    ],
+    [
+     "oilfield drum",
+     4
+    ],
+    [
+     "oilfield loading rack",
+     1
+    ],
+    [
+     "oilfield tank",
+     6
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Oil Field",
+   "file": "map_oilfield_boss_drilling.jpg",
+   "key": "oilfield_boss_drilling",
+   "name": "Wildcat Claim",
+   "objects": [
+    [
+     "oilfield doghouse",
+     1
+    ],
+    [
+     "oilfield drum",
+     7
+    ],
+    [
+     "oilfield generator",
+     1
+    ],
+    [
+     "oilfield old derrick",
+     2
+    ],
+    [
+     "oilfield pipe stack",
+     4
+    ],
+    [
+     "oilfield work pickup",
+     2
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Oil Field",
+   "file": "map_oilfield_boss_limo.jpg",
+   "key": "oilfield_boss_limo",
+   "name": "The Baron's Estate",
+   "objects": [
+    [
+     "oilfield pumpjack",
+     2
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Oil Field",
+   "file": "map_oilfield_drill_site.jpg",
+   "key": "oilfield_drill_site",
+   "name": "Drill Site",
+   "objects": [
+    [
+     "oilfield derrick",
+     1
+    ],
+    [
+     "oilfield doghouse",
+     1
+    ],
+    [
+     "oilfield drum",
+     5
+    ],
+    [
+     "oilfield generator",
+     2
+    ],
+    [
+     "oilfield pipe rack",
+     2
+    ],
+    [
+     "oilfield work pickup",
+     2
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Oil Field",
+   "file": "map_oilfield_gusher_site.jpg",
+   "key": "oilfield_gusher_site",
+   "name": "Gusher Site",
+   "objects": [
+    [
+     "oilfield drum",
+     5
+    ],
+    [
+     "oilfield flare pipe",
+     2
+    ],
+    [
+     "oilfield old derrick",
+     1
+    ],
+    [
+     "oilfield pipe stack",
+     3
+    ],
+    [
+     "oilfield shed",
+     1
+    ],
+    [
+     "oilfield wellhead",
+     5
+    ],
+    [
+     "oilfield work pickup",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Oil Field",
+   "file": "map_oilfield_pumpjack_field.jpg",
+   "key": "oilfield_pumpjack_field",
+   "name": "Pumpjack Field",
+   "objects": [
+    [
+     "oilfield drum",
+     7
+    ],
+    [
+     "oilfield flare pipe",
+     4
+    ],
+    [
+     "oilfield pumpjack",
+     6
+    ],
+    [
+     "oilfield shed",
+     1
+    ],
+    [
+     "oilfield tank",
+     2
+    ],
+    [
+     "oilfield work pickup",
+     1
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Oil Field",
+   "file": "map_oilfield_refinery.jpg",
+   "key": "oilfield_refinery",
+   "name": "Refinery",
+   "objects": [
+    [
+     "oilfield drum",
+     9
+    ],
+    [
+     "oilfield flare stack",
+     1
+    ],
+    [
+     "oilfield pipe run",
+     6
+    ],
+    [
+     "oilfield tank",
+     4
+    ],
+    [
+     "oilfield tower",
+     3
+    ],
+    [
+     "oilfield valve",
+     6
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Suburbs",
+   "file": "map_suburbs_boss.jpg",
+   "key": "suburbs_boss",
+   "name": "Trash Day",
+   "objects": [
+    [
+     "suburbs fence",
+     10
+    ],
+    [
+     "suburbs house blue",
+     1
+    ],
+    [
+     "suburbs house lilac",
+     1
+    ],
+    [
+     "suburbs house mint",
+     1
+    ],
+    [
+     "suburbs house peach",
+     1
+    ],
+    [
+     "suburbs house yellow",
+     1
+    ],
+    [
+     "suburbs mailbox",
+     4
+    ],
+    [
+     "suburbs roof blue",
+     1
+    ],
+    [
+     "suburbs roof lilac",
+     1
+    ],
+    [
+     "suburbs roof mint",
+     1
+    ],
+    [
+     "suburbs roof peach",
+     1
+    ],
+    [
+     "suburbs roof yellow",
+     1
+    ],
+    [
+     "suburbs trash can",
+     16
+    ],
+    [
+     "suburbs tree top",
+     3
+    ],
+    [
+     "suburbs tree trunk",
+     3
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Suburbs",
+   "file": "map_suburbs_boss_hoa.jpg",
+   "key": "suburbs_boss_hoa",
+   "name": "Perfect Lawn Estates",
+   "objects": [
+    [
+     "suburbs clubhouse",
+     1
+    ],
+    [
+     "suburbs fence",
+     8
+    ],
+    [
+     "suburbs flag",
+     1
+    ],
+    [
+     "suburbs flag pole",
+     1
+    ],
+    [
+     "suburbs house mint",
+     1
+    ],
+    [
+     "suburbs house yellow",
+     1
+    ],
+    [
+     "suburbs mailbox",
+     2
+    ],
+    [
+     "suburbs roof mint",
+     1
+    ],
+    [
+     "suburbs roof yellow",
+     1
+    ],
+    [
+     "suburbs sprinkler",
+     14
+    ],
+    [
+     "suburbs tree top",
+     4
+    ],
+    [
+     "suburbs tree trunk",
+     4
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Suburbs",
+   "file": "map_suburbs_boss_ice_cream.jpg",
+   "key": "suburbs_boss_ice_cream",
+   "name": "Sunny Side Park",
+   "objects": [
+    [
+     "bonus picnic table",
+     3
+    ],
+    [
+     "bonus tent",
+     1
+    ],
+    [
+     "bonus tent roof",
+     1
+    ],
+    [
+     "suburbs bench",
+     3
+    ],
+    [
+     "suburbs jungle gym",
+     1
+    ],
+    [
+     "suburbs pond",
+     1
+    ],
+    [
+     "suburbs pond rock",
+     1
+    ],
+    [
+     "suburbs slide",
+     1
+    ],
+    [
+     "suburbs swing bar",
+     1
+    ],
+    [
+     "suburbs swing post",
+     2
+    ],
+    [
+     "suburbs trash can",
+     3
+    ],
+    [
+     "suburbs tree top",
+     6
+    ],
+    [
+     "suburbs tree trunk",
+     6
+    ]
+   ],
+   "px": [
+    2800,
+    1779
+   ],
+   "size_m": [
+    70.0,
+    48.0
+   ]
+  },
+  {
+   "biome": "Suburbs",
+   "file": "map_suburbs_cul_de_sac.jpg",
+   "key": "suburbs_cul_de_sac",
+   "name": "Cul-de-sac",
+   "objects": [
+    [
+     "suburbs cul de sac island",
+     1
+    ],
+    [
+     "suburbs dog house",
+     3
+    ],
+    [
+     "suburbs fence",
+     12
+    ],
+    [
+     "suburbs house blue",
+     1
+    ],
+    [
+     "suburbs house lilac",
+     1
+    ],
+    [
+     "suburbs house mint",
+     1
+    ],
+    [
+     "suburbs house pink",
+     1
+    ],
+    [
+     "suburbs house yellow",
+     1
+    ],
+    [
+     "suburbs mailbox",
+     5
+    ],
+    [
+     "suburbs roof blue",
+     1
+    ],
+    [
+     "suburbs roof lilac",
+     1
+    ],
+    [
+     "suburbs roof mint",
+     1
+    ],
+    [
+     "suburbs roof pink",
+     1
+    ],
+    [
+     "suburbs roof yellow",
+     1
+    ],
+    [
+     "suburbs sprinkler",
+     6
+    ],
+    [
+     "suburbs trash can",
+     5
+    ],
+    [
+     "suburbs tree top",
+     4
+    ],
+    [
+     "suburbs tree trunk",
+     4
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Suburbs",
+   "file": "map_suburbs_golf_course.jpg",
+   "key": "suburbs_golf_course",
+   "name": "Golf Course",
+   "objects": [
+    [
+     "suburbs ball washer",
+     1
+    ],
+    [
+     "suburbs bench",
+     1
+    ],
+    [
+     "suburbs clubhouse",
+     1
+    ],
+    [
+     "suburbs flag",
+     1
+    ],
+    [
+     "suburbs flag pole",
+     1
+    ],
+    [
+     "suburbs pond",
+     1
+    ],
+    [
+     "suburbs pond rock",
+     1
+    ],
+    [
+     "suburbs tee marker",
+     2
+    ],
+    [
+     "suburbs tree top",
+     6
+    ],
+    [
+     "suburbs tree trunk",
+     6
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Suburbs",
+   "file": "map_suburbs_school_pickup.jpg",
+   "key": "suburbs_school_pickup",
+   "name": "School Pickup Line",
+   "objects": [
+    [
+     "suburbs bench",
+     2
+    ],
+    [
+     "suburbs bike rack",
+     2
+    ],
+    [
+     "suburbs flag",
+     1
+    ],
+    [
+     "suburbs flag pole",
+     1
+    ],
+    [
+     "suburbs jungle gym",
+     1
+    ],
+    [
+     "suburbs parked minivan",
+     3
+    ],
+    [
+     "suburbs school",
+     1
+    ],
+    [
+     "suburbs slide",
+     1
+    ],
+    [
+     "suburbs swing bar",
+     1
+    ],
+    [
+     "suburbs swing post",
+     2
+    ],
+    [
+     "suburbs trash can",
+     1
+    ],
+    [
+     "suburbs tree top",
+     4
+    ],
+    [
+     "suburbs tree trunk",
+     4
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  },
+  {
+   "biome": "Suburbs",
+   "file": "map_suburbs_strip_mall.jpg",
+   "key": "suburbs_strip_mall",
+   "name": "Strip Mall Lot",
+   "objects": [
+    [
+     "suburbs cart corral",
+     2
+    ],
+    [
+     "suburbs mall island",
+     2
+    ],
+    [
+     "suburbs mall lamp",
+     4
+    ],
+    [
+     "suburbs mall lamp post",
+     4
+    ],
+    [
+     "suburbs parked sedan",
+     10
+    ],
+    [
+     "suburbs shopping cart",
+     4
+    ],
+    [
+     "suburbs speed bump",
+     4
+    ],
+    [
+     "suburbs strip mall",
+     1
+    ],
+    [
+     "suburbs tree top",
+     2
+    ],
+    [
+     "suburbs tree trunk",
+     2
+    ]
+   ],
+   "px": [
+    2640,
+    1718
+   ],
+   "size_m": [
+    66.0,
+    46.0
+   ]
+  }
+ ],
+ "outfits": [
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_bandana_red_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_bandana_red_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Bandanas",
+   "key": "bandana_red",
+   "name": "Red",
+   "note": "",
+   "price": 0
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_bandana_sky_blue_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_bandana_sky_blue_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Bandanas",
+   "key": "bandana_sky_blue",
+   "name": "Sky blue",
+   "note": "",
+   "price": 10
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_bandana_lime_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_bandana_lime_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Bandanas",
+   "key": "bandana_lime",
+   "name": "Lime",
+   "note": "",
+   "price": 10
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_bandana_purple_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_bandana_purple_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Bandanas",
+   "key": "bandana_purple",
+   "name": "Purple",
+   "note": "",
+   "price": 10
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_bandana_charcoal_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_bandana_charcoal_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Bandanas",
+   "key": "bandana_charcoal",
+   "name": "Charcoal",
+   "note": "",
+   "price": 16
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_bandana_teal_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_bandana_teal_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Bandanas",
+   "key": "bandana_teal",
+   "name": "Teal",
+   "note": "",
+   "price": 16
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_bandana_hot_pink_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_bandana_hot_pink_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Bandanas",
+   "key": "bandana_hot_pink",
+   "name": "Hot pink",
+   "note": "",
+   "price": 16
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_bandana_gold_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_bandana_gold_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Bandanas",
+   "key": "bandana_gold",
+   "name": "Gold",
+   "note": "",
+   "price": 30
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_shell_sandstone_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_shell_sandstone_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Shell paint",
+   "key": "shell_sandstone",
+   "name": "Sandstone",
+   "note": "",
+   "price": 0
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_shell_rust_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_shell_rust_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Shell paint",
+   "key": "shell_rust",
+   "name": "Rust",
+   "note": "",
+   "price": 20
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_shell_cactus_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_shell_cactus_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Shell paint",
+   "key": "shell_cactus",
+   "name": "Cactus",
+   "note": "",
+   "price": 30
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_shell_bubblegum_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_shell_bubblegum_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Shell paint",
+   "key": "shell_bubblegum",
+   "name": "Bubblegum",
+   "note": "",
+   "price": 30
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_shell_midnight_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_shell_midnight_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Shell paint",
+   "key": "shell_midnight",
+   "name": "Midnight",
+   "note": "",
+   "price": 40
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_shell_chrome_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_shell_chrome_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Shell paint",
+   "key": "shell_chrome",
+   "name": "Chrome",
+   "note": "",
+   "price": 50
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_shell_gold_plated_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_shell_gold_plated_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Shell paint",
+   "key": "shell_gold_plated",
+   "name": "Gold plated",
+   "note": "",
+   "price": 80
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_hat_none_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_hat_none_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Hats",
+   "key": "hat_none",
+   "name": "No hat",
+   "note": "",
+   "price": 0
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_hat_cowboy_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_hat_cowboy_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Hats",
+   "key": "hat_cowboy",
+   "name": "Cowboy hat",
+   "note": "",
+   "price": 60
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_hat_trucker_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_hat_trucker_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Hats",
+   "key": "hat_trucker",
+   "name": "Trucker cap",
+   "note": "",
+   "price": 40
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_hat_trucker_back_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_hat_trucker_back_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Hats",
+   "key": "hat_trucker_back",
+   "name": "Trucker cap (backwards)",
+   "note": "",
+   "price": 40
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_look_cowboy_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_look_cowboy_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Whole looks (Suit Up)",
+   "key": "look_cowboy",
+   "name": "Cowboy Dillo",
+   "note": "Heatwave lasts 50% longer",
+   "price": 40
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_look_trucker_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_look_trucker_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Whole looks (Suit Up)",
+   "key": "look_trucker",
+   "name": "Trucker Dillo",
+   "note": "Road Rage lasts 50% longer",
+   "price": 50
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_look_suburban_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_look_suburban_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Whole looks (Suit Up)",
+   "key": "look_suburban",
+   "name": "Suburban Dillo",
+   "note": "Sugar Rush lasts 50% longer",
+   "price": 60
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_look_swamp_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_look_swamp_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Whole looks (Suit Up)",
+   "key": "look_swamp",
+   "name": "Swamp Dillo",
+   "note": "Gator Mode lasts 50% longer",
+   "price": 70
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_look_roughneck_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_look_roughneck_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Whole looks (Suit Up)",
+   "key": "look_roughneck",
+   "name": "Roughneck Dillo",
+   "note": "Gusher lasts 50% longer",
+   "price": 80
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_look_frosty_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_look_frosty_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Whole looks (Suit Up)",
+   "key": "look_frosty",
+   "name": "Frosty Dillo",
+   "note": "Avalanche lasts 50% longer",
+   "price": 90
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_look_explorer_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_look_explorer_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Whole looks (Suit Up)",
+   "key": "look_explorer",
+   "name": "Explorer Dillo",
+   "note": "Wild Mode lasts 50% longer",
+   "price": 100
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_look_disco_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_look_disco_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Whole looks (Suit Up)",
+   "key": "look_disco",
+   "name": "Disco Dillo",
+   "note": "Dance Fever lasts 50% longer",
+   "price": 110
+  },
+  {
+   "anims": {
+    "idle": {
+     "file": "outfit_look_cyber_idle.png",
+     "fps": 6.0,
+     "frames": 4
+    },
+    "walk": {
+     "file": "outfit_look_cyber_walk.png",
+     "fps": 10.0,
+     "frames": 6
+    }
+   },
+   "group": "Whole looks (Suit Up)",
+   "key": "look_cyber",
+   "name": "Cyber Dillo",
+   "note": "Overclock lasts 50% longer",
+   "price": 120
+  }
+ ],
+ "pets": [
+  {
+   "file": "pet_sunny.jpg",
+   "key": "sunny"
+  },
+  {
+   "file": "pet_spotty.jpg",
+   "key": "spotty"
+  },
+  {
+   "file": "pet_glowy.jpg",
+   "key": "glowy"
+  },
+  {
+   "file": "pet_tex.jpg",
+   "key": "tex"
+  },
+  {
+   "file": "pet_zippy.jpg",
+   "key": "zippy"
+  },
+  {
+   "file": "pet_sir_wiggles.jpg",
+   "key": "sir_wiggles"
+  }
+ ],
+ "scenes": [
+  {
+   "file": "scene_title_1.jpg",
+   "group": "Title screen",
+   "key": "title_1",
+   "name": "Title screen",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_title_2.jpg",
+   "group": "Title screen",
+   "key": "title_2",
+   "name": "Title screen (a little later)",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_burrow_start.jpg",
+   "group": "The Burrow",
+   "key": "burrow_start",
+   "name": "The Burrow (where you land)",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_burrow_overview.jpg",
+   "group": "From above",
+   "key": "burrow_overview",
+   "name": "The Burrow from above",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_burrow_grandpa.jpg",
+   "group": "The Burrow",
+   "key": "burrow_grandpa",
+   "name": "Grandpa's Goods",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_burrow_tailor.jpg",
+   "group": "The Burrow",
+   "key": "burrow_tailor",
+   "name": "Crow Tailor",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_burrow_sheriff.jpg",
+   "group": "The Burrow",
+   "key": "burrow_sheriff",
+   "name": "Sheriff's Bounties",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_burrow_seed_bait.jpg",
+   "group": "The Burrow",
+   "key": "burrow_seed_bait",
+   "name": "Seed & Bait",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_burrow_mole_digs.jpg",
+   "group": "The Burrow",
+   "key": "burrow_mole_digs",
+   "name": "Mole's Digs",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_burrow_phone.jpg",
+   "group": "The Burrow",
+   "key": "burrow_phone",
+   "name": "The red phone booth",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_burrow_phone_book.jpg",
+   "group": "The Burrow",
+   "key": "burrow_phone_book",
+   "name": "The phone book (change who you play as)",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_grandpa_room.jpg",
+   "group": "Burrow rooms",
+   "key": "grandpa_room",
+   "name": "Grandpa Room",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_grandpa_room_overview.jpg",
+   "group": "From above",
+   "key": "grandpa_room_overview",
+   "name": "Grandpa Room from above",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_tailor_room.jpg",
+   "group": "Burrow rooms",
+   "key": "tailor_room",
+   "name": "Tailor Room",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_tailor_room_overview.jpg",
+   "group": "From above",
+   "key": "tailor_room_overview",
+   "name": "Tailor Room from above",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_sheriff_room.jpg",
+   "group": "Burrow rooms",
+   "key": "sheriff_room",
+   "name": "Sheriff Room",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_sheriff_room_overview.jpg",
+   "group": "From above",
+   "key": "sheriff_room_overview",
+   "name": "Sheriff Room from above",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_seed_room.jpg",
+   "group": "Burrow rooms",
+   "key": "seed_room",
+   "name": "Seed Room",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_seed_room_overview.jpg",
+   "group": "From above",
+   "key": "seed_room_overview",
+   "name": "Seed Room from above",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_mole_room.jpg",
+   "group": "Burrow rooms",
+   "key": "mole_room",
+   "name": "Mole Room",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_mole_room_overview.jpg",
+   "group": "From above",
+   "key": "mole_room_overview",
+   "name": "Mole Room from above",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_game_room.jpg",
+   "group": "Burrow rooms",
+   "key": "game_room",
+   "name": "Game Room",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_game_room_overview.jpg",
+   "group": "From above",
+   "key": "game_room_overview",
+   "name": "Game Room from above",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_trophy_hall.jpg",
+   "group": "Burrow rooms",
+   "key": "trophy_hall",
+   "name": "Trophy Hall",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_trophy_hall_overview.jpg",
+   "group": "From above",
+   "key": "trophy_hall_overview",
+   "name": "Trophy Hall from above",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_mud_spa.jpg",
+   "group": "Burrow rooms",
+   "key": "mud_spa",
+   "name": "Mud Spa",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_mud_spa_overview.jpg",
+   "group": "From above",
+   "key": "mud_spa_overview",
+   "name": "Mud Spa from above",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_picker_desert.jpg",
+   "group": "Biome picker",
+   "key": "picker_desert",
+   "name": "Desert",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_picker_highway.jpg",
+   "group": "Biome picker",
+   "key": "picker_highway",
+   "name": "Texas Highway",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_picker_suburbs.jpg",
+   "group": "Biome picker",
+   "key": "picker_suburbs",
+   "name": "Suburbs",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_picker_bayou.jpg",
+   "group": "Biome picker",
+   "key": "picker_bayou",
+   "name": "Bayou",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_picker_oilfield.jpg",
+   "group": "Biome picker",
+   "key": "picker_oilfield",
+   "name": "Oil Field",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_picker_ice.jpg",
+   "group": "Biome picker",
+   "key": "picker_ice",
+   "name": "Ice",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_picker_jungle.jpg",
+   "group": "Biome picker",
+   "key": "picker_jungle",
+   "name": "Jungle",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_picker_disco.jpg",
+   "group": "Biome picker",
+   "key": "picker_disco",
+   "name": "Disco",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_picker_cyberpunk.jpg",
+   "group": "Biome picker",
+   "key": "picker_cyberpunk",
+   "name": "Cyberpunk",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_fight_roadrunner_1.jpg",
+   "group": "Roommate fights",
+   "key": "fight_roadrunner_1",
+   "name": "Roadrunner's fight: who's that?",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_fight_roadrunner_2.jpg",
+   "group": "Roommate fights",
+   "key": "fight_roadrunner_2",
+   "name": "Roadrunner's fight: the VS card",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_fight_roadrunner_3.jpg",
+   "group": "Roommate fights",
+   "key": "fight_roadrunner_3",
+   "name": "Roadrunner's fight: Mesa Top",
+   "px": [
+    1920,
+    1080
+   ]
+  },
+  {
+   "file": "scene_run_hud.jpg",
+   "group": "In a run",
+   "key": "run_hud",
+   "name": "A run (the HUD, with the special move's dial bottom left)",
+   "px": [
+    1920,
+    1080
+   ]
+  }
+ ]
 }

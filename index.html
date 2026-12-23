@@ -38,7 +38,7 @@
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; cursor: pointer;
           transition: transform .12s, box-shadow .12s; display: flex; flex-direction: column; }
   .card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(46, 34, 47, .15); }
-  .pic { height: 180px; display: flex; align-items: center; justify-content: center; overflow: hidden;
+  .pic { height: 196px; display: flex; align-items: center; justify-content: center; overflow: hidden;
          background: repeating-conic-gradient(#efe0c8 0 25%, #f6ead7 0 50%) 0 0 / 16px 16px; }
   .wide .pic { height: 200px; background: #2a2230; }
   .pic img { max-width: 100%; max-height: 100%; object-fit: contain; }
@@ -60,7 +60,7 @@
   #viewer.open { display: flex; flex-direction: column; }
   .vtop { display: flex; align-items: center; gap: 12px; padding: 10px 16px; border-bottom: 1px solid #33283a; }
   .vtop h3 { margin: 0; font-size: 17px; }
-  .vtop .vnote { color: #b8a58f; font-size: 13px; flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .vtop .vnote { color: #b8a58f; font-size: 13px; flex: 1; }
   .vbtn { background: #2c2233; color: #f1e4d2; border: 1px solid #45384d; border-radius: 6px; padding: 5px 11px;
           cursor: pointer; font: 600 13px "Segoe UI", sans-serif; }
   .vbtn:hover { background: #3c2f45; }
@@ -178,7 +178,7 @@ function card(it, list, index) {
   const pic = el("div", "pic");
   if (it.anims && it.anims.length) {
     const cv = el("canvas");
-    cv._pl = spritePlayer(cv, it.anims[0], 160);
+    cv._pl = spritePlayer(cv, it.anims[0], 192);
     seen.observe(cv);
     pic.append(cv);
   } else if (it.img) {
@@ -224,7 +224,7 @@ function render() {
       if (!hits.length) continue;
       any = true;
       const h = el("h2", null, s.title + ": " + g.title);
-      main.append(h, grid(hits, s.id === "maps" || s.id === "places"));
+      main.append(h, grid(hits, g.wide || s.id === "maps" || s.id === "places"));
     }
     if (!any) main.append(el("div", "empty", "Nothing matches “" + q + "”."));
     return;
@@ -238,7 +238,7 @@ function render() {
   s.groups.forEach((g, i) => {
     const h = el("h2", null, g.title); h.id = "g" + i;
     h.append(el("small", null, g.items.length + (g.items.length === 1 ? " item" : " items")));
-    main.append(h, grid(g.items, s.id === "maps" || s.id === "places"));
+    main.append(h, grid(g.items, g.wide || s.id === "maps" || s.id === "places"));
   });
 }
 $("search").addEventListener("input", render);
