@@ -43,7 +43,7 @@
   .wide .pic { height: 200px; background: #2a2230; }
   .pic img { max-width: 100%; max-height: 100%; object-fit: contain; }
   .pixel { image-rendering: pixelated; }
-  .pic canvas { image-rendering: pixelated; }
+  .pic canvas { image-rendering: pixelated; max-width: 100%; max-height: 100%; object-fit: contain; }
   .info { padding: 8px 11px 10px; }
   .info b { display: block; font-size: 14px; }
   .info p { margin: 2px 0 0; color: var(--muted); font-size: 12px; display: -webkit-box; -webkit-line-clamp: 2;
@@ -85,6 +85,33 @@
   .thumb img { height: 46px; }
   .thumb span { font-size: 10px; color: #b8a58f; }
   .thumb.on { border-color: var(--rust2); }
+  .hint .touch { display: none; }
+  @media (pointer: coarse) { .hint .touch { display: inline; } .hint .mouse { display: none; } }
+
+  /* phones: two pictures side by side, bigger buttons, and the viewer stacked top to bottom */
+  @media (max-width: 700px) {
+    .bar { flex-wrap: wrap; gap: 4px 12px; padding: 10px 14px; }
+    .bar h1 { font-size: 16px; }
+    .bar input { width: 100%; margin: 4px 0 0; font-size: 16px; }      /* (iPhones zoom in on a smaller box) */
+    nav { padding: 0 6px; }
+    nav button { padding: 11px 11px 13px; }
+    main { padding: 12px 12px 50px; }
+    .jump a { font-size: 13px; padding: 7px 12px; border-radius: 16px; }
+    h2 { scroll-margin-top: 60px; }
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .grid.wide { grid-template-columns: minmax(0, 1fr); }
+    .pic { height: 150px; }
+    .wide .pic { height: auto; aspect-ratio: 16 / 9; }
+    .chips { display: none; }                                          /* (tap the card: all its moves are there) */
+    .vtop { flex-wrap: wrap; gap: 8px; padding: 8px 12px; }
+    .vtop h3 { flex: 1; min-width: 0; font-size: 16px; }
+    .vtop .vnote { order: 9; flex: 0 0 100%; max-height: 5.6em; overflow-y: auto; }
+    .vtop .vnote:empty { display: none; }
+    .vbtn { padding: 9px 13px; white-space: nowrap; }
+    .vbody { flex-direction: column; }
+    #side { width: auto; max-height: 26vh; border-left: 0; border-top: 1px solid #33283a; }
+    .vbottom { padding: 8px 12px 14px; }
+  }
 </style>
 </head>
 <body>
@@ -107,7 +134,8 @@
     <button class="vbtn" id="vclose" title="Close (Esc)">&#10005;</button>
   </div>
   <div class="vbody">
-    <div id="stage"><span class="hint">Drag to pan, scroll to zoom, double-click to zoom in. F = fit.</span>
+    <div id="stage"><span class="hint"><span class="mouse">Drag to pan, scroll to zoom, double-click to zoom in. F = fit.</span><span
+      class="touch">Drag to move, pinch to zoom</span></span>
       <span class="zoomtag" id="zoomtag"></span></div>
     <div id="side"></div>
   </div>
@@ -269,12 +297,24 @@ function zoomAt(px, py, f) {
 }
 stage.addEventListener("wheel", (e) => { e.preventDefault(); const r = stage.getBoundingClientRect();
   zoomAt(e.clientX - r.left, e.clientY - r.top, e.deltaY < 0 ? 1.2 : 1 / 1.2); }, { passive: false });
-let drag = null;
-stage.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: e.clientY, vx: view.x, vy: view.y };
+// One finger (or the mouse) moves the picture, two fingers zoom it.
+const fingers = new Map();
+function spot(e) { const r = stage.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+stage.addEventListener("pointerdown", (e) => { fingers.set(e.pointerId, spot(e));
   stage.setPointerCapture(e.pointerId); stage.classList.add("drag"); });
-stage.addEventListener("pointermove", (e) => { if (!drag) return;
-  view.x = drag.vx + e.clientX - drag.x; view.y = drag.vy + e.clientY - drag.y; applyView(); });
-stage.addEventListener("pointerup", () => { drag = null; stage.classList.remove("drag"); });
+stage.addEventListener("pointermove", (e) => {
+  const was = fingers.get(e.pointerId), now = spot(e);
+  if (!was || fingers.size > 2) return;
+  fingers.set(e.pointerId, now);
+  if (fingers.size === 1) { view.x += now.x - was.x; view.y += now.y - was.y; applyView(); return; }
+  let other; for (const [id, f] of fingers) if (id !== e.pointerId) other = f;
+  const before = Math.hypot(was.x - other.x, was.y - other.y), after = Math.hypot(now.x - other.x, now.y - other.y);
+  view.x += (now.x - was.x) / 2; view.y += (now.y - was.y) / 2;
+  zoomAt((now.x + other.x) / 2, (now.y + other.y) / 2, before > 5 ? after / before : 1);
+});
+function lift(e) { fingers.delete(e.pointerId); if (!fingers.size) stage.classList.remove("drag"); }
+stage.addEventListener("pointerup", lift);
+stage.addEventListener("pointercancel", lift);
 stage.addEventListener("dblclick", (e) => { const r = stage.getBoundingClientRect();
   zoomAt(e.clientX - r.left, e.clientY - r.top, 2); });
 
@@ -298,8 +338,14 @@ function showSprite(anim) {
   stage.prepend(stageCanvas);
   fit();
 }
-function openViewer(list, index) { vList = list; vIndex = index; $("viewer").classList.add("open"); showItem(); }
-function closeViewer() { $("viewer").classList.remove("open"); clearStage(); }
+function openViewer(list, index) {
+  if (!$("viewer").classList.contains("open")) history.pushState("viewer", "");
+  vList = list; vIndex = index; $("viewer").classList.add("open"); showItem();
+}
+// Back (the phone's button or swipe) closes the picture instead of leaving the site; the X does the same.
+function closeViewer() { if (history.state === "viewer") history.back(); else shutViewer(); }
+function shutViewer() { $("viewer").classList.remove("open"); fingers.clear(); clearStage(); }
+window.addEventListener("popstate", shutViewer);
 function findMap(key) {
   for (const s of A.sections) for (const g of s.groups) for (const it of g.items) if (it.key === key) return [g.items, it];
   return null;
@@ -343,6 +389,7 @@ function showItem() {
     side.append(ul);
     if (it.w) side.append(el("p", null, it.w + " x " + it.h + " pixels"));
   }
+  if (stageCanvas) fit();                       // (again, now that the buttons under it have taken their room)
 }
 $("vclose").onclick = closeViewer;
 $("vprev").onclick = () => { vIndex = (vIndex - 1 + vList.length) % vList.length; showItem(); };
@@ -356,8 +403,14 @@ document.addEventListener("keydown", (e) => {
   else if (e.key === "+" || e.key === "=") { const r = stage.getBoundingClientRect(); zoomAt(r.width / 2, r.height / 2, 1.25); }
   else if (e.key === "-") { const r = stage.getBoundingClientRect(); zoomAt(r.width / 2, r.height / 2, 0.8); }
 });
-window.addEventListener("resize", () => { if ($("viewer").classList.contains("open")) fit(); });
+// On a phone the title and the search box scroll away and only the tabs stay at the top.
+function stickTabs() {
+  const phone = window.matchMedia("(max-width: 700px)").matches;
+  document.querySelector("header").style.top = phone ? -document.querySelector(".bar").offsetHeight + "px" : "0";
+}
+window.addEventListener("resize", () => { stickTabs(); if ($("viewer").classList.contains("open")) fit(); });
 render();
+stickTabs();
 </script>
 </body>
 </html>
